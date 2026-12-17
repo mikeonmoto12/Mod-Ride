@@ -1,0 +1,1450 @@
+[
+  {
+    "Type": "Actor",
+    "Name": "Tv_Actor_PitlaneReplay",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Actor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_Actor_PitlaneReplay.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.45"
+      },
+      "Tags": [
+        "ReplayTarget"
+      ],
+      "InstanceComponents": [
+        {
+          "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_Actor_PitlaneReplay.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.45"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "BP_PostProcessSequence_Replay_C",
+    "Name": "BP_PostProcessSequence_Replay_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Cutscenes/LightingVFX/Replay/BP_PostProcessSequence_Replay.BP_PostProcessSequence_Replay_C'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Template": {
+      "ObjectName": "BP_PostProcessSequence_Replay_C'Default__BP_PostProcessSequence_Replay_C'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/LightingVFX/Replay/BP_PostProcessSequence_Replay.1"
+    },
+    "Properties": {
+      "PostProcess": {
+        "ObjectName": "PostProcessComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.PostProcess'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.30"
+      },
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.39"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.39"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.39"
+        },
+        {
+          "ObjectName": "PostProcessComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.PostProcess'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.30"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "CutsceneInfoActor_BP_C",
+    "Name": "CutsceneInfoActor_BP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/cameras/Blueprints/CutsceneInfoActor_BP.CutsceneInfoActor_BP_C'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Template": {
+      "ObjectName": "CutsceneInfoActor_BP_C'Default__CutsceneInfoActor_BP_C'",
+      "ObjectPath": "ride4/Content/assets/data/cameras/Blueprints/CutsceneInfoActor_BP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.CutsceneInfoActor_BP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.40"
+      },
+      "CutscenePivotInfos": [
+        {
+          "CutscenePosition": {
+            "X": -11276.495,
+            "Y": -19348.74,
+            "Z": 2144.4634
+          },
+          "CutsceneInitPosition": {
+            "X": -10775.728,
+            "Y": -19306.877,
+            "Z": 2186.6917
+          },
+          "CutsceneRotation": {
+            "Pitch": 3.597556,
+            "Yaw": 143.06972,
+            "Roll": 0.000155
+          },
+          "CutsceneAperture": 0.5,
+          "CutsceneFocalLength": 20.0,
+          "CutsceneFocusDistance": 1790.3706,
+          "CutsceneTag": "TrackPreviewSequence_1"
+        },
+        {
+          "CutscenePosition": {
+            "X": -29147.133,
+            "Y": 16445.678,
+            "Z": 1476.1228
+          },
+          "CutsceneInitPosition": {
+            "X": -29348.469,
+            "Y": 16873.562,
+            "Z": 1528.3224
+          },
+          "CutsceneRotation": {
+            "Pitch": 0.97684,
+            "Yaw": -85.95838,
+            "Roll": -0.197754
+          },
+          "CutsceneAperture": 3.206163,
+          "CutsceneFocalLength": 29.493982,
+          "CutsceneFocusDistance": 1582.7994,
+          "CutsceneTag": "TrackPreviewSequence_2"
+        },
+        {
+          "CutscenePosition": {
+            "X": -24788.893,
+            "Y": -18405.16,
+            "Z": 585.7051
+          },
+          "CutsceneInitPosition": {
+            "X": -26613.312,
+            "Y": -18226.889,
+            "Z": 361.84595
+          },
+          "CutsceneRotation": {
+            "Pitch": 6.972223,
+            "Yaw": 5.284421,
+            "Roll": 0.000249
+          },
+          "CutsceneAperture": 0.5,
+          "CutsceneFocalLength": 75.594376,
+          "CutsceneFocusDistance": 7180.693,
+          "CutsceneTag": "TrackPreviewSequence_3"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.CutsceneInfoActor_BP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.40"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Cameras:PersistentLevel.CutsceneInfoActor_BP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.40"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "DefaultLevelSequenceInstanceData",
+    "Name": "InstanceData",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DefaultLevelSequenceInstanceData'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.16"
+    }
+  },
+  {
+    "Type": "DefaultLevelSequenceInstanceData",
+    "Name": "InstanceData",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DefaultLevelSequenceInstanceData'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.17"
+    }
+  },
+  {
+    "Type": "DefaultLevelSequenceInstanceData",
+    "Name": "InstanceData",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DefaultLevelSequenceInstanceData'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.18"
+    }
+  },
+  {
+    "Type": "DefaultLevelSequenceInstanceData",
+    "Name": "InstanceData",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DefaultLevelSequenceInstanceData'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.19"
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.31"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 14.0,
+        "SensorAspectRatio": 2.5714285
+      },
+      "FocusSettings": {
+        "FocusMethod": "ECameraFocusMethod::Tracking",
+        "TrackingFocusSettings": {
+          "ActorToTrack": {
+            "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+            "SubPathString": "PersistentLevel.Tv_Actor_PitlaneReplay"
+          }
+        }
+      },
+      "CurrentFocusDistance": 7786.7827,
+      "FieldOfView": 54.432224,
+      "AspectRatio": 2.5714285,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.46"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.32"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 14.0,
+        "SensorAspectRatio": 2.5714285
+      },
+      "FocusSettings": {
+        "FocusMethod": "ECameraFocusMethod::Tracking",
+        "TrackingFocusSettings": {
+          "ActorToTrack": {
+            "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+            "SubPathString": "PersistentLevel.Tv_Actor_PitlaneReplay"
+          }
+        }
+      },
+      "CurrentFocalLength": 199.09492,
+      "CurrentAperture": 1.5,
+      "CurrentFocusDistance": 4850.889,
+      "FieldOfView": 10.332033,
+      "AspectRatio": 2.5714285,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.47"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.33"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 14.0,
+        "SensorAspectRatio": 2.5714285
+      },
+      "FocusSettings": {
+        "FocusMethod": "ECameraFocusMethod::Tracking",
+        "TrackingFocusSettings": {
+          "ActorToTrack": {
+            "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+            "SubPathString": "PersistentLevel.Tv_Actor_PitlaneReplay"
+          }
+        }
+      },
+      "CurrentFocalLength": 191.03261,
+      "CurrentAperture": 1.5,
+      "CurrentFocusDistance": 7876.8687,
+      "FieldOfView": 10.765575,
+      "AspectRatio": 2.5714285,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.48"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.34"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 14.0,
+        "SensorAspectRatio": 2.5714285
+      },
+      "FocusSettings": {
+        "FocusMethod": "ECameraFocusMethod::Tracking",
+        "TrackingFocusSettings": {
+          "ActorToTrack": {
+            "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+            "SubPathString": "PersistentLevel.Tv_Actor_PitlaneReplay"
+          }
+        }
+      },
+      "CurrentFocalLength": 461.46854,
+      "CurrentAperture": 1.5,
+      "CurrentFocusDistance": 11463.19,
+      "FieldOfView": 4.4674835,
+      "AspectRatio": 2.5714285,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.49"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.35"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 14.0,
+        "SensorAspectRatio": 2.5714285
+      },
+      "FocusSettings": {
+        "FocusMethod": "ECameraFocusMethod::Tracking",
+        "TrackingFocusSettings": {
+          "ActorToTrack": {
+            "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+            "SubPathString": "PersistentLevel.Tv_Actor_PitlaneReplay"
+          }
+        }
+      },
+      "CurrentFocalLength": 135.0513,
+      "CurrentAperture": 1.5,
+      "CurrentFocusDistance": 7915.344,
+      "FieldOfView": 15.183585,
+      "AspectRatio": 2.5714285,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.50"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_01'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.36"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 20.25
+      },
+      "CurrentFocusDistance": 100000.0,
+      "FieldOfView": 54.432224,
+      "AspectRatio": 1.7777778,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.51"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.37"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 20.25
+      },
+      "FocusSettings": {
+        "ManualFocusDistance": 677.0414
+      },
+      "CurrentFocalLength": 35.000877,
+      "CurrentFocusDistance": 677.0414,
+      "FieldOfView": 54.431053,
+      "AspectRatio": 1.7777778,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.52"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCineCameraComponent",
+    "Name": "CameraComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCineCameraComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.38"
+    },
+    "Properties": {
+      "Filmback": {
+        "SensorWidth": 36.0,
+        "SensorHeight": 20.25
+      },
+      "FocusSettings": {
+        "ManualFocusDistance": 677.0414
+      },
+      "CurrentFocalLength": 35.000877,
+      "CurrentFocusDistance": 7180.693,
+      "FieldOfView": 54.431053,
+      "AspectRatio": 1.7777778,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.53"
+      }
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'Cameras'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.54"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'Cameras:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.24"
+      },
+      "LevelBuildDataId": "8995D5D2-4564B454-D3A5FC92-0A30DE2A",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'Cameras:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.55"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'Cameras:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.55"
+      },
+      null,
+      {
+        "ObjectName": "BP_PostProcessSequence_Replay_C'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.1"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_01'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.36"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.37"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.38"
+      },
+      {
+        "ObjectName": "CutsceneInfoActor_BP_C'Cameras:PersistentLevel.CutsceneInfoActor_BP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.2"
+      },
+      {
+        "ObjectName": "Actor'Cameras:PersistentLevel.Tv_Actor_PitlaneReplay'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.0"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.31"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.32"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.33"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.34"
+      },
+      {
+        "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.35"
+      },
+      {
+        "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.17"
+      },
+      {
+        "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.18"
+      },
+      {
+        "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.19"
+      },
+      {
+        "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.16"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'Cameras:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.24"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "LevelSequenceActor",
+    "Name": "LS_ReplayPitLane_BrandsHatch_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "LevelSequence": {
+        "AssetPathName": "/Game/assets/graphics/environments/BrandsHatch/Cutscenes/LS_ReplayPitLane_BrandsHatch.LS_ReplayPitLane_BrandsHatch",
+        "SubPathString": ""
+      },
+      "BurnInOptions": {
+        "ObjectName": "LevelSequenceBurnInOptions'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2.BurnInOptions'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.20"
+      },
+      "BindingOverrides": {
+        "ObjectName": "MovieSceneBindingOverrides'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2.BindingOverrides'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.25"
+      },
+      "DefaultInstanceData": {
+        "ObjectName": "DefaultLevelSequenceInstanceData'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2.InstanceData'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.3"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2.SceneComp'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.41"
+      },
+      "Tags": [
+        "ReplaySequence"
+      ]
+    }
+  },
+  {
+    "Type": "LevelSequenceActor",
+    "Name": "LS_TrackPreview_BrandsHatch_01_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "LevelSequence": {
+        "AssetPathName": "/Game/assets/graphics/environments/BrandsHatch/Cutscenes/LS_TrackPreview_BrandsHatch_01.LS_TrackPreview_BrandsHatch_01",
+        "SubPathString": ""
+      },
+      "BurnInOptions": {
+        "ObjectName": "LevelSequenceBurnInOptions'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2.BurnInOptions'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.21"
+      },
+      "BindingOverrides": {
+        "ObjectName": "MovieSceneBindingOverrides'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2.BindingOverrides'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.26"
+      },
+      "DefaultInstanceData": {
+        "ObjectName": "DefaultLevelSequenceInstanceData'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2.InstanceData'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.4"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2.SceneComp'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.42"
+      },
+      "Tags": [
+        "TrackPreviewSequence_1"
+      ]
+    }
+  },
+  {
+    "Type": "LevelSequenceActor",
+    "Name": "LS_TrackPreview_BrandsHatch_02_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "LevelSequence": {
+        "AssetPathName": "/Game/assets/graphics/environments/BrandsHatch/Cutscenes/LS_TrackPreview_BrandsHatch_02.LS_TrackPreview_BrandsHatch_02",
+        "SubPathString": ""
+      },
+      "BurnInOptions": {
+        "ObjectName": "LevelSequenceBurnInOptions'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5.BurnInOptions'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.22"
+      },
+      "BindingOverrides": {
+        "ObjectName": "MovieSceneBindingOverrides'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5.BindingOverrides'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.27"
+      },
+      "DefaultInstanceData": {
+        "ObjectName": "DefaultLevelSequenceInstanceData'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5.InstanceData'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.5"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5.SceneComp'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.43"
+      },
+      "Tags": [
+        "TrackPreviewSequence_2"
+      ]
+    }
+  },
+  {
+    "Type": "LevelSequenceActor",
+    "Name": "LS_TrackPreview_BrandsHatch_03_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "LevelSequence": {
+        "AssetPathName": "/Game/assets/graphics/environments/BrandsHatch/Cutscenes/LS_TrackPreview_BrandsHatch_03.LS_TrackPreview_BrandsHatch_03",
+        "SubPathString": ""
+      },
+      "BurnInOptions": {
+        "ObjectName": "LevelSequenceBurnInOptions'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8.BurnInOptions'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.23"
+      },
+      "BindingOverrides": {
+        "ObjectName": "MovieSceneBindingOverrides'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8.BindingOverrides'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.28"
+      },
+      "DefaultInstanceData": {
+        "ObjectName": "DefaultLevelSequenceInstanceData'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8.InstanceData'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.6"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8.SceneComp'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.44"
+      },
+      "Tags": [
+        "TrackPreviewSequence_3"
+      ]
+    }
+  },
+  {
+    "Type": "LevelSequenceBurnInOptions",
+    "Name": "BurnInOptions",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceBurnInOptions'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.16"
+    }
+  },
+  {
+    "Type": "LevelSequenceBurnInOptions",
+    "Name": "BurnInOptions",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceBurnInOptions'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.17"
+    }
+  },
+  {
+    "Type": "LevelSequenceBurnInOptions",
+    "Name": "BurnInOptions",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceBurnInOptions'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.18"
+    }
+  },
+  {
+    "Type": "LevelSequenceBurnInOptions",
+    "Name": "BurnInOptions",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelSequenceBurnInOptions'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.19"
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "6D3A7F07-43B58393-01C4D383-070F663F",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "MovieSceneBindingOverrides",
+    "Name": "BindingOverrides",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBindingOverrides'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.16"
+    }
+  },
+  {
+    "Type": "MovieSceneBindingOverrides",
+    "Name": "BindingOverrides",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBindingOverrides'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.17"
+    }
+  },
+  {
+    "Type": "MovieSceneBindingOverrides",
+    "Name": "BindingOverrides",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBindingOverrides'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.18"
+    }
+  },
+  {
+    "Type": "MovieSceneBindingOverrides",
+    "Name": "BindingOverrides",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBindingOverrides'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.19"
+    }
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'Cameras:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.55"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "PostProcessComponent",
+    "Name": "PostProcess",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PostProcessComponent'",
+    "Outer": {
+      "ObjectName": "BP_PostProcessSequence_Replay_C'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.1"
+    },
+    "Template": {
+      "ObjectName": "PostProcessComponent'BP_PostProcessSequence_Replay_C:PostProcess_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/LightingVFX/Replay/BP_PostProcessSequence_Replay.2"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.39"
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_PitLaneReplay_01",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.7"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.46"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.46"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_PitLaneReplay_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "FollowVehicle": 1.0,
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.8"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.47"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.47"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_PitLaneReplay_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "FollowVehicle": 1.0,
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.9"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.48"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.48"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_PitLaneReplay_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "FollowVehicle": 1.0,
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.10"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.49"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.49"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_PitLaneReplay_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "FollowVehicle": 1.0,
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.11"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.50"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.50"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_TrackPreview_01",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_01.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.12"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.51"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_01.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.51"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_TrackPreview_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_2.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.13"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.52"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_2.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.52"
+      }
+    }
+  },
+  {
+    "Type": "ReplayCineCameraActor",
+    "Name": "Tv_cam_TrackPreview_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ReplayCineCameraActor'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "CameraComponent": {
+        "ObjectName": "IgnitionCineCameraComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_3.CameraComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.14"
+      },
+      "SceneComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.53"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cameras:PersistentLevel.Tv_cam_TrackPreview_3.SceneComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.53"
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "BP_PostProcessSequence_Replay_C'Cameras:PersistentLevel.BP_PostProcessSequence_Replay_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.1"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'BP_PostProcessSequence_Replay_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/LightingVFX/Replay/BP_PostProcessSequence_Replay.3"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -25990.0,
+        "Y": 21760.0,
+        "Z": 1420.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "CutsceneInfoActor_BP_C'Cameras:PersistentLevel.CutsceneInfoActor_BP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.2"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'CutsceneInfoActor_BP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/cameras/Blueprints/CutsceneInfoActor_BP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -32270.0,
+        "Y": 11870.0,
+        "Z": 1420.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_ReplayPitLane_BrandsHatch_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.16"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -8800.0,
+        "Y": 37280.0,
+        "Z": 1530.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.17"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -37780.0,
+        "Y": -3920.0,
+        "Z": 1720.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_02_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.18"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -31930.0,
+        "Y": -15030.0,
+        "Z": 540.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "LevelSequenceActor'Cameras:PersistentLevel.LS_TrackPreview_BrandsHatch_03_8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.19"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -30480.0,
+        "Y": -14970.0,
+        "Z": 410.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "Actor'Cameras:PersistentLevel.Tv_Actor_PitlaneReplay'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.0"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -12000.0,
+        "Y": 37190.0,
+        "Z": 1550.0
+      },
+      "CreationMethod": "EComponentCreationMethod::Instance"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_01'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.31"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -10430.0,
+        "Y": 37640.0,
+        "Z": 1540.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.32"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -219.7493,
+        "Y": 36166.77,
+        "Z": 2377.1501
+      },
+      "RelativeRotation": {
+        "Pitch": -4.0014114,
+        "Yaw": 175.03577,
+        "Roll": 5.081668E-07
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.33"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -13941.46,
+        "Y": 35282.87,
+        "Z": 1868.8083
+      },
+      "RelativeRotation": {
+        "Pitch": -6.6815023,
+        "Yaw": 44.48887,
+        "Roll": 1.7192237E-06
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_4'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.34"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -21091.162,
+        "Y": 25535.715,
+        "Z": 1917.1117
+      },
+      "RelativeRotation": {
+        "Pitch": -1.4227693,
+        "Yaw": 52.043304,
+        "Roll": -6.93905E-07
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_PitLaneReplay_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.35"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -31678.953,
+        "Y": 8013.832,
+        "Z": 1498.1141
+      },
+      "RelativeRotation": {
+        "Pitch": 0.084468946,
+        "Yaw": 56.000797,
+        "Roll": -3.001551E-08
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_01'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.36"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -37830.0,
+        "Y": -3970.0,
+        "Z": 1730.0
+      },
+      "ComponentVelocity": {
+        "X": -1078674.9,
+        "Y": 624684.75,
+        "Z": -16840.887
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.37"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -23494.014,
+        "Y": -18599.664,
+        "Z": 603.4564
+      },
+      "RelativeRotation": {
+        "Pitch": 3.1776156,
+        "Yaw": 155.53673,
+        "Roll": 0.00018208036
+      },
+      "ComponentVelocity": {
+        "X": 289048.22,
+        "Y": -1791894.6,
+        "Z": -44620.086
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ReplayCineCameraActor'Cameras:PersistentLevel.Tv_cam_TrackPreview_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.38"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -23484.014,
+        "Y": -18589.664,
+        "Z": 603.4564
+      },
+      "RelativeRotation": {
+        "Pitch": 3.1776156,
+        "Yaw": 155.53673,
+        "Roll": 0.00018208036
+      },
+      "ComponentVelocity": {
+        "X": 156584.22,
+        "Y": -22140.291,
+        "Z": 2130.144
+      }
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "Cameras",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras",
+    "PersistentLevel": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'Cameras:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.15"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'Cameras:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Cameras.29"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

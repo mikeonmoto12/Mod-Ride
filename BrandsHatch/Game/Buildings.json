@@ -1,0 +1,3792 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "Buildings_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings",
+    "SuperStruct": {
+      "ObjectName": "Class'LevelScriptActor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "ClassFlags": "CLASS_Config | CLASS_Optional | CLASS_NotPlaceable | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "Buildings_C'Default__Buildings_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.1"
+    }
+  },
+  {
+    "Type": "Buildings_C",
+    "Name": "Default__Buildings_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.Buildings_C'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings"
+  },
+  {
+    "Type": "Actor",
+    "Name": "InstancerActor",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Actor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "HierarchicalInstancedStaticMeshComponent'Buildings:PersistentLevel.InstancerActor.HierarchicalInstancedStaticMeshComponent_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.4"
+      },
+      "Tags": [
+        "InstancerActor"
+      ],
+      "InstanceComponents": [
+        {
+          "ObjectName": "HierarchicalInstancedStaticMeshComponent'Buildings:PersistentLevel.InstancerActor.HierarchicalInstancedStaticMeshComponent_0'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.4"
+        },
+        {
+          "ObjectName": "HierarchicalInstancedStaticMeshComponent'Buildings:PersistentLevel.InstancerActor.HierarchicalInstancedStaticMeshComponent_1'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.5"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Buildings_C",
+    "Name": "Buildings_C_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.Buildings_C'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Template": {
+      "ObjectName": "Buildings_C'Default__Buildings_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.1"
+    }
+  },
+  {
+    "Type": "HierarchicalInstancedStaticMeshComponent",
+    "Name": "HierarchicalInstancedStaticMeshComponent_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'HierarchicalInstancedStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "Actor'Buildings:PersistentLevel.InstancerActor'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.2"
+    },
+    "Properties": {
+      "SortedInstances": [
+        3,
+        2,
+        4,
+        0,
+        8,
+        1,
+        7,
+        5,
+        6
+      ],
+      "NumBuiltInstances": 9,
+      "BuiltInstanceBounds": {
+        "Min": {
+          "X": -31315.953,
+          "Y": -45024.99,
+          "Z": 539.39185
+        },
+        "Max": {
+          "X": 51860.637,
+          "Y": 32240.023,
+          "Z": 5118.4688
+        },
+        "IsValid": 1
+      },
+      "CacheMeshExtendedBounds": {
+        "Origin": {
+          "X": 0.0,
+          "Y": 3.0517578E-05,
+          "Z": 215.1135
+        },
+        "BoxExtent": {
+          "X": 81.21317,
+          "Y": 259.18115,
+          "Z": 220.5134
+        },
+        "SphereRadius": 349.85223
+      },
+      "InstanceCountToRender": 9,
+      "InstancingRandomSeed": 4329,
+      "InstanceReorderTable": [
+        3,
+        5,
+        1,
+        0,
+        2,
+        7,
+        8,
+        6,
+        4
+      ],
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Marshal_Both_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Marshal_Both_01/SM_BRA_Marshal_Both_01.1"
+      },
+      "BodyInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "CreationMethod": "EComponentCreationMethod::Instance"
+    },
+    "PerInstanceSMData": [
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -0.225865,
+            "W": 0.9724207,
+            "IsNormalized": true,
+            "Size": 0.99830705,
+            "SizeSquared": 0.996617
+          },
+          "Translation": {
+            "X": -31128.816,
+            "Y": 10281.167,
+            "Z": 1294.1814
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.24905029,
+            "W": 0.9667426,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.99661726
+          },
+          "Translation": {
+            "X": 9430.798,
+            "Y": -25082.31,
+            "Z": 2203.797
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.7282655,
+            "W": 0.6828224,
+            "IsNormalized": true,
+            "Size": 0.9983071,
+            "SizeSquared": 0.9966171
+          },
+          "Translation": {
+            "X": -7368.3525,
+            "Y": -19201.664,
+            "Z": 2342.7397
+          },
+          "Scale3D": {
+            "X": 0.9999999,
+            "Y": 0.9999999,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.5285747,
+            "W": 0.84689194,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -29121.771,
+            "Y": -8249.451,
+            "Z": 544.7918
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.25566974,
+            "W": 0.965013,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -1345.8618,
+            "Y": -1727.9071,
+            "Z": 2556.884
+          },
+          "Scale3D": {
+            "X": 0.99999994,
+            "Y": 0.99999994,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.25566974,
+            "W": 0.965013,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": 18512.121,
+            "Y": -44759.594,
+            "Z": 3353.951
+          },
+          "Scale3D": {
+            "X": 0.99999994,
+            "Y": 0.99999994,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.80289334,
+            "W": 0.5932786,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": 51589.035,
+            "Y": -39906.61,
+            "Z": 4682.8423
+          },
+          "Scale3D": {
+            "X": 1.0000001,
+            "Y": 1.0000001,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.36260557,
+            "W": 0.9301261,
+            "IsNormalized": true,
+            "Size": 0.9983072,
+            "SizeSquared": 0.9966173
+          },
+          "Translation": {
+            "X": 14802.986,
+            "Y": -5923.005,
+            "Z": 3364.542
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -0.4245333,
+            "W": 0.90354234,
+            "IsNormalized": true,
+            "Size": 0.9983072,
+            "SizeSquared": 0.9966173
+          },
+          "Translation": {
+            "X": -17852.893,
+            "Y": 32012.068,
+            "Z": 1645.6095
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      }
+    ],
+    "ClusterTree": [
+      {
+        "MinInstanceScale": {
+          "X": 0.9999999,
+          "Y": 0.9999999,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0000001,
+          "Y": 1.0000001,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -31315.953,
+          "Y": -45024.99,
+          "Z": 539.39185
+        },
+        "FirstChild": 1,
+        "BoundMax": {
+          "X": 51860.637,
+          "Y": 32240.023,
+          "Z": 5118.4688
+        },
+        "LastChild": 9,
+        "FirstInstance": 0,
+        "LastInstance": 8
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -29390.281,
+          "Y": -8436.271,
+          "Z": 539.39185
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -28853.262,
+          "Y": -8062.6313,
+          "Z": 980.4187
+        },
+        "LastChild": -1,
+        "FirstInstance": 0,
+        "LastInstance": 0
+      },
+      {
+        "MinInstanceScale": {
+          "X": 0.9999999,
+          "Y": 0.9999999,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 0.9999999,
+          "Y": 0.9999999,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -7632.222,
+          "Y": -19299.385,
+          "Z": 2337.3398
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -7104.483,
+          "Y": -19103.943,
+          "Z": 2778.3667
+        },
+        "LastChild": -1,
+        "FirstInstance": 1,
+        "LastInstance": 1
+      },
+      {
+        "MinInstanceScale": {
+          "X": 0.99999994,
+          "Y": 0.99999994,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 0.99999994,
+          "Y": 0.99999994,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -1544.7484,
+          "Y": -1993.3,
+          "Z": 2551.4841
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -1146.9752,
+          "Y": -1462.5142,
+          "Z": 2992.511
+        },
+        "LastChild": -1,
+        "FirstInstance": 2,
+        "LastInstance": 2
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -31315.953,
+          "Y": 10012.725,
+          "Z": 1288.7815
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -30941.68,
+          "Y": 10549.609,
+          "Z": 1729.8083
+        },
+        "LastChild": -1,
+        "FirstInstance": 3,
+        "LastInstance": 3
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -18104.242,
+          "Y": 31784.113,
+          "Z": 1640.2096
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -17601.543,
+          "Y": 32240.023,
+          "Z": 2081.2363
+        },
+        "LastChild": -1,
+        "FirstInstance": 4,
+        "LastInstance": 4
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": 9234.465,
+          "Y": -25348.47,
+          "Z": 2198.3972
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": 9627.131,
+          "Y": -24816.15,
+          "Z": 2639.424
+        },
+        "LastChild": -1,
+        "FirstInstance": 5,
+        "LastInstance": 5
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": 14567.781,
+          "Y": -6168.766,
+          "Z": 3359.142
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": 15038.191,
+          "Y": -5677.2437,
+          "Z": 3800.169
+        },
+        "LastChild": -1,
+        "FirstInstance": 6,
+        "LastInstance": 6
+      },
+      {
+        "MinInstanceScale": {
+          "X": 0.99999994,
+          "Y": 0.99999994,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 0.99999994,
+          "Y": 0.99999994,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": 18313.234,
+          "Y": -45024.99,
+          "Z": 3348.551
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": 18711.008,
+          "Y": -44494.2,
+          "Z": 3789.578
+        },
+        "LastChild": -1,
+        "FirstInstance": 7,
+        "LastInstance": 7
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0000001,
+          "Y": 1.0000001,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0000001,
+          "Y": 1.0000001,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": 51317.434,
+          "Y": -40060.35,
+          "Z": 4677.4424
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": 51860.637,
+          "Y": -39752.867,
+          "Z": 5118.4688
+        },
+        "LastChild": -1,
+        "FirstInstance": 8,
+        "LastInstance": 8
+      }
+    ]
+  },
+  {
+    "Type": "HierarchicalInstancedStaticMeshComponent",
+    "Name": "HierarchicalInstancedStaticMeshComponent_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'HierarchicalInstancedStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "Actor'Buildings:PersistentLevel.InstancerActor'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.2"
+    },
+    "Properties": {
+      "SortedInstances": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "NumBuiltInstances": 10,
+      "BuiltInstanceBounds": {
+        "Min": {
+          "X": -24292.863,
+          "Y": 19271.066,
+          "Z": 1227.6416
+        },
+        "Max": {
+          "X": -20579.998,
+          "Y": 24792.877,
+          "Z": 1787.2518
+        },
+        "IsValid": 1
+      },
+      "CacheMeshExtendedBounds": {
+        "Origin": {
+          "X": 0.0006713867,
+          "Y": -6.1035156E-05,
+          "Z": 221.78099
+        },
+        "BoxExtent": {
+          "X": 258.07407,
+          "Y": 413.15912,
+          "Z": 222.11758
+        },
+        "SphereRadius": 525.3092
+      },
+      "InstanceCountToRender": 10,
+      "InstancingRandomSeed": 18234,
+      "InstanceReorderTable": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Box_Paddock'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Box_Paddock.1"
+      },
+      "bUseDefaultCollision": true,
+      "BodyInstance": {
+        "ObjectType": "ECC_WorldStatic",
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "AttachParent": {
+        "ObjectName": "HierarchicalInstancedStaticMeshComponent'Buildings:PersistentLevel.InstancerActor.HierarchicalInstancedStaticMeshComponent_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.4"
+      },
+      "CreationMethod": "EComponentCreationMethod::Instance"
+    },
+    "PerInstanceSMData": [
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.46386775,
+            "W": 0.88399315,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -21066.621,
+            "Y": 24345.756,
+            "Z": 1343.3533
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.002269945,
+            "Y": -0.0043258406,
+            "Z": 0.463862,
+            "W": 0.88398266,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -21415.701,
+            "Y": 23839.941,
+            "Z": 1330.3013
+          },
+          "Scale3D": {
+            "X": 0.99999994,
+            "Y": 1.0,
+            "Z": 0.99999994
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.46386775,
+            "W": 0.88399315,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -21723.725,
+            "Y": 23322.121,
+            "Z": 1319.1287
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.4740081,
+            "W": 0.87859744,
+            "IsNormalized": true,
+            "Size": 0.9983071,
+            "SizeSquared": 0.99661714
+          },
+          "Translation": {
+            "X": -22040.168,
+            "Y": 22820.242,
+            "Z": 1306.4028
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.47019592,
+            "W": 0.8806434,
+            "IsNormalized": true,
+            "Size": 0.9983071,
+            "SizeSquared": 0.9966171
+          },
+          "Translation": {
+            "X": -22343.06,
+            "Y": 22301.043,
+            "Z": 1293.6008
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.4808633,
+            "W": 0.8748644,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -22627.229,
+            "Y": 21798.959,
+            "Z": 1277.0552
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.4808633,
+            "W": 0.8748644,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -22960.182,
+            "Y": 21274.393,
+            "Z": 1265.8467
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.4808633,
+            "W": 0.8748644,
+            "IsNormalized": true,
+            "Size": 0.99830717,
+            "SizeSquared": 0.9966172
+          },
+          "Translation": {
+            "X": -23238.41,
+            "Y": 20773.031,
+            "Z": 1254.7799
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.49613047,
+            "W": 0.86629766,
+            "IsNormalized": true,
+            "Size": 0.9983071,
+            "SizeSquared": 0.9966171
+          },
+          "Translation": {
+            "X": -23529.686,
+            "Y": 20240.168,
+            "Z": 1240.6738
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      },
+      {
+        "TransformData": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.49613047,
+            "W": 0.86629766,
+            "IsNormalized": true,
+            "Size": 0.9983071,
+            "SizeSquared": 0.9966171
+          },
+          "Translation": {
+            "X": -23805.914,
+            "Y": 19702.732,
+            "Z": 1227.9781
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "IsRotationNormalized": true
+        }
+      }
+    ],
+    "ClusterTree": [
+      {
+        "MinInstanceScale": {
+          "X": 0.99999994,
+          "Y": 1.0,
+          "Z": 0.99999994
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -24292.863,
+          "Y": 19271.066,
+          "Z": 1227.6416
+        },
+        "FirstChild": 1,
+        "BoundMax": {
+          "X": -20579.998,
+          "Y": 24792.877,
+          "Z": 1787.2518
+        },
+        "LastChild": 10,
+        "FirstInstance": 0,
+        "LastInstance": 9
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -24292.863,
+          "Y": 19271.066,
+          "Z": 1227.6416
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -23318.965,
+          "Y": 20134.398,
+          "Z": 1671.8767
+        },
+        "LastChild": -1,
+        "FirstInstance": 0,
+        "LastInstance": 0
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -24016.635,
+          "Y": 19808.502,
+          "Z": 1240.3373
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -23042.736,
+          "Y": 20671.834,
+          "Z": 1684.5724
+        },
+        "LastChild": -1,
+        "FirstInstance": 1,
+        "LastInstance": 1
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -23725.535,
+          "Y": 20333.715,
+          "Z": 1254.4434
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -22751.285,
+          "Y": 21212.348,
+          "Z": 1698.6785
+        },
+        "LastChild": -1,
+        "FirstInstance": 2,
+        "LastInstance": 2
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -23447.307,
+          "Y": 20835.076,
+          "Z": 1265.5101
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -22473.057,
+          "Y": 21713.709,
+          "Z": 1709.7452
+        },
+        "LastChild": -1,
+        "FirstInstance": 3,
+        "LastInstance": 3
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -23114.354,
+          "Y": 21359.643,
+          "Z": 1276.7186
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -22140.104,
+          "Y": 22238.275,
+          "Z": 1720.9537
+        },
+        "LastChild": -1,
+        "FirstInstance": 4,
+        "LastInstance": 4
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -22829.955,
+          "Y": 21856.74,
+          "Z": 1293.2643
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -21856.166,
+          "Y": 22745.346,
+          "Z": 1737.4994
+        },
+        "LastChild": -1,
+        "FirstInstance": 5,
+        "LastInstance": 5
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -22527.178,
+          "Y": 22377.688,
+          "Z": 1306.0663
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -21553.158,
+          "Y": 23262.797,
+          "Z": 1750.3014
+        },
+        "LastChild": -1,
+        "FirstInstance": 6,
+        "LastInstance": 6
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -22210.348,
+          "Y": 22875.0,
+          "Z": 1318.7921
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -21237.102,
+          "Y": 23769.242,
+          "Z": 1763.0272
+        },
+        "LastChild": -1,
+        "FirstInstance": 7,
+        "LastInstance": 7
+      },
+      {
+        "MinInstanceScale": {
+          "X": 0.99999994,
+          "Y": 1.0,
+          "Z": 0.99999994
+        },
+        "MaxInstanceScale": {
+          "X": 0.99999994,
+          "Y": 1.0,
+          "Z": 0.99999994
+        },
+        "BoundMin": {
+          "X": -21904.785,
+          "Y": 23389.256,
+          "Z": 1327.439
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -20929.082,
+          "Y": 24287.057,
+          "Z": 1776.7043
+        },
+        "LastChild": -1,
+        "FirstInstance": 8,
+        "LastInstance": 8
+      },
+      {
+        "MinInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MaxInstanceScale": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "BoundMin": {
+          "X": -21553.244,
+          "Y": 23898.635,
+          "Z": 1343.0167
+        },
+        "FirstChild": -1,
+        "BoundMax": {
+          "X": -20579.998,
+          "Y": 24792.877,
+          "Z": 1787.2518
+        },
+        "LastChild": -1,
+        "FirstInstance": 9,
+        "LastInstance": 9
+      }
+    ]
+  },
+  {
+    "Type": "InstancedFoliageActor",
+    "Name": "InstancedFoliageActor_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'InstancedFoliageActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Buildings:PersistentLevel.InstancedFoliageActor_0.RootComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.10"
+      }
+    },
+    "FoliageInfos": {}
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'Buildings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.77"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'Buildings:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.8"
+      },
+      "LevelScriptActor": {
+        "ObjectName": "Buildings_C'Buildings:PersistentLevel.Buildings_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.3"
+      },
+      "LevelBuildDataId": "87E4DD0F-4C0E96E2-0E7455B2-D618A36B",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'Buildings:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.78"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'Buildings:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.78"
+      },
+      null,
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_01_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.16"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_02_9'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.17"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_03_21'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.18"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_04_24'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.19"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_05_27'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.20"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_06_36'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.21"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_07_42'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.22"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_08_53'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.23"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_09_59'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.24"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Light_Sign_01_65'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.25"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Marshal_Both_02_89'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.26"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_01_95'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.13"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_02_101'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.14"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_03_107'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.15"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_01_113'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.37"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_02_116'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.38"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_01_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.40"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_02_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.41"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_03_8'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.42"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_04_11'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.43"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_01_14'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.34"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_02_17'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.35"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PaddockTower_29'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.33"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_01_54'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.27"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_02_62'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.28"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_03_68'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.29"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_04_71'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.30"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_05_79'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.31"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_06_82'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.32"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Box_Paddock11'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.11"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Box_Paddock12'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.12"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.39"
+      },
+      {
+        "ObjectName": "InstancedFoliageActor'Buildings:PersistentLevel.InstancedFoliageActor_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.6"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Sponsor_Bridge01_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.36"
+      },
+      {
+        "ObjectName": "Actor'Buildings:PersistentLevel.InstancerActor'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.2"
+      },
+      {
+        "ObjectName": "Buildings_C'Buildings:PersistentLevel.Buildings_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.3"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'Buildings:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.8"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": {
+      "ObjectName": "Buildings_C'Buildings:PersistentLevel.Buildings_C_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.3"
+    },
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "F9D995B1-44026BC5-B884A6A0-DF2AA92B",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'Buildings:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.78"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "InstancedFoliageActor'Buildings:PersistentLevel.InstancedFoliageActor_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.6"
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Box_Paddock11",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Box_Paddock11.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.44"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Box_Paddock11.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.44"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Box_Paddock12",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Box_Paddock12.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.45"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Box_Paddock12.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.45"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Bridge_01_95",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_01_95.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.46"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_01_95.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.46"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Bridge_02_101",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_02_101.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.47"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_02_101.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.47"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Bridge_03_107",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_03_107.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.48"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Bridge_03_107.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.48"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_01_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_01_5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.49"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_01_5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.49"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_02_9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_02_9.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.50"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_02_9.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.50"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_03_21",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_03_21.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.51"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_03_21.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.51"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_04_24",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_04_24.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.52"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_04_24.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.52"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_05_27",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_05_27.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.53"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_05_27.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.53"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_06_36",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_06_36.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.54"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_06_36.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.54"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_07_42",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_07_42.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.55"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_07_42.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.55"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_08_53",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_08_53.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.56"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_08_53.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.56"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Building_09_59",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_09_59.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.57"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Building_09_59.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.57"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Light_Sign_01_65",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Light_Sign_01_65.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.58"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Light_Sign_01_65.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.58"
+      },
+      "Tags": [
+        "SemaphoreActor"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Marshal_Both_02_89",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Marshal_Both_02_89.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.59"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Marshal_Both_02_89.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.59"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_01_54",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_01_54.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.60"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_01_54.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.60"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_02_62",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_02_62.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.61"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_02_62.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.61"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_03_68",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_03_68.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.62"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_03_68.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.62"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_04_71",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_04_71.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.63"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_04_71.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.63"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_05_79",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_05_79.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.64"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_05_79.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.64"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Paddock_06_82",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_06_82.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.65"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Paddock_06_82.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.65"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_PaddockTower_29",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PaddockTower_29.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.66"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PaddockTower_29.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.66"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_PitlaneBuilding_01_14",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_01_14.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.67"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_01_14.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.67"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_PitlaneBuilding_02_17",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_02_17.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.68"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_02_17.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.68"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Sponsor_Bridge01_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Sponsor_Bridge01_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.69"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Sponsor_Bridge01_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.69"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Tribune_01_113",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_01_113.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.70"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_01_113.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.70"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Tribune_02_116",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_02_116.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.71"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_02_116.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.71"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Tribune_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_3.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.72"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Tribune_3.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.72"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Wall_Pitlane_01_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_01_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.73"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_01_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.73"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Wall_Pitlane_02_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_02_5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.74"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_02_5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.74"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Wall_Pitlane_03_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_03_8.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.75"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_03_8.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.75"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_BRA_Wall_Pitlane_04_11",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_04_11.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.76"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_04_11.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.76"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Box_Paddock11'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.11"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Box_Paddock'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Box_Paddock.1"
+      },
+      "OverrideMaterials": [
+        null
+      ],
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -24099.418,
+        "Y": 19186.672,
+        "Z": 1214.1543
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 59.599728,
+        "Roll": 0.0
+      }
+    },
+    "LODData": [
+      {
+        "MapBuildDataId": "3188858441C355257961A2B5F696CF11",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 20331
+        }
+      },
+      {
+        "MapBuildDataId": "6827A360E4F1A757CA9A78538596BCAD",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 10660
+        }
+      },
+      {
+        "MapBuildDataId": "4E3DE4DA8BD2389A30CA42775DA036C0",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 4365
+        }
+      }
+    ]
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Box_Paddock12'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.12"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_Paddock_Box_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects_OUT/Pitlane/SM_Paddock_Box/SM_Paddock_Box_01.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -24280.799,
+        "Y": 18590.021,
+        "Z": 1205.5823
+      },
+      "RelativeRotation": {
+        "Pitch": 0.8448397,
+        "Yaw": -29.069891,
+        "Roll": -0.086291015
+      },
+      "RelativeScale3D": {
+        "X": 1.0,
+        "Y": 0.88360417,
+        "Z": 1.1174772
+      }
+    },
+    "LODData": [
+      {
+        "MapBuildDataId": "6E8981F7414D88C23FD43990E0996B20",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 19945
+        }
+      },
+      {
+        "MapBuildDataId": "280FEEDB4AA2FAF3AD6A5BAF99E50956",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 10624
+        }
+      },
+      {
+        "MapBuildDataId": "C80E39694E7C482B71CE79BAD29D409E",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 4340
+        }
+      },
+      {
+        "MapBuildDataId": "F98DCE8C474156DD151E8C8B5561174D",
+        "OverrideVertexColors": {
+          "Stride": 4,
+          "NumVertices": 1911
+        }
+      }
+    ]
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_01_95'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.13"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Bridge_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Bridges/SM_BRA_Bridge_01/SM_BRA_Bridge_01.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Terrain",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -13453.151,
+        "Y": -17752.924,
+        "Z": 1746.113
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_02_101'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.14"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Bridge_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Bridges/SM_BRA_Bridge_02/SM_BRA_Bridge_02.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Terrain",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "PhysMaterialOverride": {
+          "ObjectName": "PhysicalMaterial'Concrete_Props'",
+          "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Concrete_Props.0"
+        }
+      },
+      "RelativeLocation": {
+        "X": 6934.212,
+        "Y": -16200.615,
+        "Z": 2551.2104
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 24.618296,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Bridge_03_107'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.15"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Bridge_03'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Bridges/SM_BRA_Bridge_03/SM_BRA_Bridge_03.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Terrain",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "PhysMaterialOverride": {
+          "ObjectName": "PhysicalMaterial'Concrete_Props'",
+          "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Concrete_Props.0"
+        }
+      },
+      "RelativeLocation": {
+        "X": 6283.949,
+        "Y": 23841.8,
+        "Z": 2330.4897
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 35.342133,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_01_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.16"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_01/SM_BRA_Building_01.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -47110.0,
+        "Y": -6060.0,
+        "Z": 2240.0
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -10.000029,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_02_9'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.17"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_02/SM_BRA_Building_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -25835.31,
+        "Y": -26600.0,
+        "Z": 906.5962
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 3.6871362,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_03_21'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.18"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_03'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_03/SM_BRA_Building_03.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": 601.78253,
+        "Y": 19460.744,
+        "Z": 2347.9143
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -42.47709,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_04_24'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.19"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_04'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_04/SM_BRA_Building_04.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -6554.914,
+        "Y": 42478.863,
+        "Z": 1949.2329
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 187.23778,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_05_27'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.20"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_05'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_05/SM_BRA_Building_05.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -23324.818,
+        "Y": 37885.19,
+        "Z": 2230.074
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 32.555504,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_06_36'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.21"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_06'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_06/SM_BRA_Building_06.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -39445.254,
+        "Y": 16575.232,
+        "Z": 2248.7446
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -20.765045,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_07_42'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.22"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_07'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_07/SM_BRA_Building_07.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -51627.65,
+        "Y": -14248.226,
+        "Z": 2136.342
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -49.221245,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_08_53'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.23"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_08'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_08/SM_BRA_Building_08.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -41503.703,
+        "Y": -20732.451,
+        "Z": 1182.1543
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -47.193527,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Building_09_59'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.24"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Building_09'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Building_09/SM_BRA_Building_09.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -13356.254,
+        "Y": -5595.4224,
+        "Z": 1629.7507
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 34.358894,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Light_Sign_01_65'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.25"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Light_Sign_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Light_Sign_01/SM_BRA_Light_Sign_01.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -31463.56,
+        "Y": 9554.948,
+        "Z": 1327.631
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 155.18657,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Marshal_Both_02_89'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.26"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Marshal_Both_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Marshal_Both_02/SM_BRA_Marshal_Both_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -40535.652,
+        "Y": -7760.467,
+        "Z": 1860.2638
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 9.605918,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_01_54'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.27"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_01.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -26792.379,
+        "Y": 13502.975,
+        "Z": 1130.466
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 59.58978,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_02_62'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.28"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_02.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -26720.424,
+        "Y": 13493.556,
+        "Z": 1104.5944
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 61.141083,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_03_68'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.29"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_03'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_03.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -25048.766,
+        "Y": 16664.78,
+        "Z": 1162.5452
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 60.631866,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_04_71'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.30"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_04'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_04.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -23395.756,
+        "Y": 19737.48,
+        "Z": 1187.614
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 59.386593,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_05_79'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.31"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_05'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_05.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -21551.182,
+        "Y": 22956.72,
+        "Z": 1229.373
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 58.22012,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Paddock_06_82'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.32"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Paddock_06'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_Paddock_06.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -19527.363,
+        "Y": 25940.05,
+        "Z": 1361.3917
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 57.58468,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PaddockTower_29'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.33"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_PaddockTower'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Paddock/SM_BRA_PaddockTower.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -28907.451,
+        "Y": 9550.917,
+        "Z": 872.90753
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 59.184864,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_01_14'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.34"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_PitlaneBuilding_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_PitlaneBuilding/SM_BRA_PitlaneBuilding_01.1"
+      },
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -37414.043,
+        "Y": 7319.5947,
+        "Z": 1879.1838
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -25.375816,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_PitlaneBuilding_02_17'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.35"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_PitlaneBuilding_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_PitlaneBuilding/SM_BRA_PitlaneBuilding_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -37251.074,
+        "Y": 7236.266,
+        "Z": 2018.0
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -25.046223,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Sponsor_Bridge01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.36"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Sponsor_Bridge01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Bridges/SM_BRA_Bridge_01/SM_BRA_Sponsor_Bridge01.1"
+      },
+      "StreamingDistanceMultiplier": 5.0,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_01_113'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.37"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Tribune_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Tribunes/SM_BRA_Tribune_01/SM_BRA_Tribune_01.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -41460.492,
+        "Y": -3890.952,
+        "Z": 2028.9146
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -16.955654,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_02_116'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.38"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Tribune_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Tribunes/SM_BRA_Tribune_02/SM_BRA_Tribune_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -23989.135,
+        "Y": -22792.8,
+        "Z": 832.39484
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -173.3413,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Tribune_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.39"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Tribune_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Tribunes/SM_BRA_Tribune_02/SM_BRA_Tribune_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "OverrideMaterials": [
+        null
+      ],
+      "bAffectDistanceFieldLighting": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -33020.727,
+        "Y": 16043.531,
+        "Z": 1766.357
+      },
+      "RelativeRotation": {
+        "Pitch": -0.058485746,
+        "Yaw": -295.46072,
+        "Roll": -2.0971062
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_01_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.40"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Wall_Pitlane_01'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Wall_Pitlane_01/SM_BRA_Wall_Pitlane_01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -21589.127,
+        "Y": 27547.168,
+        "Z": 1419.8335
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -40.0,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_02_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.41"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Wall_Pitlane_02'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Wall_Pitlane_01/SM_BRA_Wall_Pitlane_02.1"
+      },
+      "bUseDefaultCollision": false,
+      "bCastFarShadow": true,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -25176.695,
+        "Y": 21659.559,
+        "Z": 1280.7866
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -30.0,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_03_8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.42"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Wall_Pitlane_03'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Wall_Pitlane_01/SM_BRA_Wall_Pitlane_03.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -28174.445,
+        "Y": 15989.059,
+        "Z": 1156.6417
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -27.5,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Buildings:PersistentLevel.SM_BRA_Wall_Pitlane_04_11'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.43"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_BRA_Wall_Pitlane_04'",
+        "ObjectPath": "ride4/Content/assets/graphics/environments/BrandsHatch/Buildings/Generics/SM_BRA_Wall_Pitlane_01/SM_BRA_Wall_Pitlane_04.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "CollisionEnabled": "ECollisionEnabled::NoCollision",
+        "bInterpolateWhenSubStepping": false,
+        "CollisionProfileName": "NoCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": -28173.994,
+        "Y": 15989.904,
+        "Z": 1156.7666
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -27.5,
+        "Roll": 0.0
+      }
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "Buildings",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings",
+    "PersistentLevel": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'Buildings:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.7"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'Buildings:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/Buildings.9"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

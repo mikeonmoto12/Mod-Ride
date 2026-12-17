@@ -1,0 +1,1228 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "BrandsHatch_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch",
+    "SuperStruct": {
+      "ObjectName": "Class'LevelScriptActor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "ClassFlags": "CLASS_Config | CLASS_Optional | CLASS_NotPlaceable | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "BrandsHatch_C'Default__BrandsHatch_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.1"
+    }
+  },
+  {
+    "Type": "BrandsHatch_C",
+    "Name": "Default__BrandsHatch_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.BrandsHatch_C'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch"
+  },
+  {
+    "Type": "BookMark",
+    "Name": "BookMark_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BookMark'",
+    "Outer": {
+      "ObjectName": "WorldSettings'BrandsHatch:PersistentLevel.WorldSettings_1'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.44"
+    },
+    "Properties": {
+      "Location": {
+        "X": -35766.855,
+        "Y": 1836.0073,
+        "Z": 1851.9238
+      },
+      "Rotation": {
+        "Pitch": -1.8221436,
+        "Yaw": -815.28613,
+        "Roll": -1.2806605E-06
+      },
+      "HiddenLevels": [
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_2",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_3",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_4",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_0",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_12",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_8",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_15",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_16",
+        "LevelStreamingDynamic /Game/maps/Tracks/BrandsHatch/BrandsHatch.BrandsHatch:LevelStreamingDynamic_17"
+      ]
+    }
+  },
+  {
+    "Type": "BrandsHatch_C",
+    "Name": "BrandsHatch_C_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.BrandsHatch_C'",
+    "Outer": {
+      "ObjectName": "Level'BrandsHatch:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.5"
+    },
+    "Template": {
+      "ObjectName": "BrandsHatch_C'Default__BrandsHatch_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.1"
+    }
+  },
+  {
+    "Type": "InstancedFoliageActor",
+    "Name": "InstancedFoliageActor_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'InstancedFoliageActor'",
+    "Outer": {
+      "ObjectName": "Level'BrandsHatch:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.5"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'BrandsHatch:PersistentLevel.InstancedFoliageActor_0.RootComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.42"
+      }
+    },
+    "FoliageInfos": {}
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'BrandsHatch:PersistentLevel.Model_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.40"
+      },
+      "LevelScriptActor": {
+        "ObjectName": "BrandsHatch_C'BrandsHatch:PersistentLevel.BrandsHatch_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.3"
+      },
+      "StreamingTextureGuids": [
+        "D5F387A5-475254AB-A5269586-19542C26",
+        "6AFA5825-4991AEE3-ECDD3B8B-D5345888",
+        "176EE41E-465BFAB6-AEB85FBB-C9FCAD8F",
+        "9C995DBB-453D9568-054E658F-761F0E1F",
+        "DE7F91FA-4D57CF4C-A115CABE-2AF1225E"
+      ],
+      "LevelBuildDataId": "89E9F90E-4C7BEA69-A1FFD5A3-FA72DFD8",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'BrandsHatch:PersistentLevel.WorldSettings_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.44"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'BrandsHatch:PersistentLevel.WorldSettings_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.44"
+      },
+      null,
+      {
+        "ObjectName": "InstancedFoliageActor'BrandsHatch:PersistentLevel.InstancedFoliageActor_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.4"
+      },
+      {
+        "ObjectName": "BrandsHatch_C'BrandsHatch:PersistentLevel.BrandsHatch_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.3"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Engine/Maps/Entry",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'BrandsHatch:PersistentLevel.Model_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.40"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": {
+      "ObjectName": "BrandsHatch_C'BrandsHatch:PersistentLevel.BrandsHatch_C_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.3"
+    },
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingAlwaysLoaded'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/common/limbo.Limbo",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.7812499,
+        "G": 1.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "E5FF00"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingAlwaysLoaded'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Lighting.Lighting",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.30468702,
+        "A": 1.0,
+        "Hex": "FF0096"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingAlwaysLoaded'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/VFX.VFX",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.29687476,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "0094FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/ForkA.ForkA",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.75000006,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FFE100"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Terrain.Terrain",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.81249976,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "00E9FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_10",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Vegetation.Vegetation",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.35156202,
+        "A": 1.0,
+        "Hex": "FF00A0"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_11",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Buildings.Buildings",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.804688,
+        "G": 0.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "E800FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_12",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CamerasForkB.CamerasForkB",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.757813,
+        "G": 0.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "E200FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_13",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CamerasForkA.CamerasForkA",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.0625,
+        "A": 1.0,
+        "Hex": "00FF46"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_14",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Cameras.Cameras",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.82031256,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FFEA00"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_15",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Sounds_Crowd_A.Sounds_Crowd_A",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.710938,
+        "G": 0.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "DC00FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_16",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Sounds_Crowd_B.Sounds_Crowd_B",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.03906226,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "0037FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_17",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Crowd_A.Crowd_A",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.17968726,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "0076FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_18",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Crowd_B.Crowd_B",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.359375,
+        "G": 0.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "A200FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_19",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Characters.Characters",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.03906226,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "0037FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Splines.Splines",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.81250024,
+        "A": 1.0,
+        "Hex": "00FFE9"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_20",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Photographers.Photographers",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.28125,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FF9100"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_21",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Grass.Grass",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.75000006,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FFE100"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_22",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CH_TimeAttack_1.CH_TimeAttack_1",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.49218702,
+        "A": 1.0,
+        "Hex": "FF00BA"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_23",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Mechanics.Mechanics",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.2890625,
+        "G": 0.0,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "9200FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_24",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Pitlane_barriers.Pitlane_barriers",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.960937,
+        "A": 1.0,
+        "Hex": "FF00FB"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_25",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Sounds_AMB_Race.Sounds_AMB_Race",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.25,
+        "A": 1.0,
+        "Hex": "00FF89"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_26",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Sounds_AMB_TimeAttack.Sounds_AMB_TimeAttack",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.67187524,
+        "A": 1.0,
+        "Hex": "00FFD6"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_27",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CH_TrackKnowledge_1.CH_TrackKnowledge_1",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.50781274,
+        "A": 1.0,
+        "Hex": "00FFBD"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_28",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CH_TrackKnowledge_2.CH_TrackKnowledge_2",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.07812488,
+        "G": 1.0,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "4FFF00"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_29",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CH_TimeAttack_2.CH_TimeAttack_2",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.32812452,
+        "A": 1.0,
+        "Hex": "FF009B"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/SplinesA.SplinesA",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.9843745,
+        "A": 1.0,
+        "Hex": "FF00FE"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_30",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/CH_TimeAttack_3.CH_TimeAttack_3",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.64843726,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "00D3FF"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/SplinesB.SplinesB",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.67968756,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FFD700"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/ForkB.ForkB",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.67187524,
+        "A": 1.0,
+        "Hex": "00FFD6"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Props.Props",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.74218774,
+        "A": 1.0,
+        "Hex": "00FFE0"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_7",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Props_Barriers.Props_Barriers",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.140625,
+        "B": 0.0,
+        "A": 1.0,
+        "Hex": "FF6900"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Sounds.Sounds",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 1.0,
+        "B": 0.2265625,
+        "A": 1.0,
+        "Hex": "00FF83"
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingDynamic",
+    "Name": "LevelStreamingDynamic_9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LevelStreamingDynamic'",
+    "Outer": {
+      "ObjectName": "World'BrandsHatch'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.43"
+    },
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/maps/Tracks/BrandsHatch/Game/Decals.Decals",
+        "SubPathString": ""
+      },
+      "LevelColor": {
+        "R": 0.0,
+        "G": 0.24999976,
+        "B": 1.0,
+        "A": 1.0,
+        "Hex": "0089FF"
+      }
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'BrandsHatch:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.5"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "E107ACBF-4EE96E8B-10A011AC-20D9EDD5",
+    "LightmassSettings": [
+      {
+        "bUseTwoSidedLighting": false,
+        "bShadowIndirectOnly": false,
+        "bUseEmissiveForStaticLighting": false,
+        "bUseVertexNormalForHemisphereGather": false,
+        "EmissiveLightFalloffExponent": 8.0,
+        "EmissiveLightExplicitInfluenceRadius": 0.0,
+        "EmissiveBoost": 1.0,
+        "DiffuseBoost": 1.0,
+        "SpecularBoost": 0.0,
+        "FullyOccludedSamplesFraction": 1.0
+      }
+    ]
+  },
+  {
+    "Type": "NavigationSystemConfig",
+    "Name": "NavigationSystemConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'BrandsHatch:PersistentLevel.WorldSettings_1'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.44"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "InstancedFoliageActor'BrandsHatch:PersistentLevel.InstancedFoliageActor_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.4"
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "BrandsHatch",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch",
+    "PersistentLevel": {
+      "ObjectName": "Level'BrandsHatch:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.5"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": [
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.10"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.21"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.32"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_4'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.34"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_7'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.37"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_9'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.39"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_10'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.11"
+      },
+      {
+        "ObjectName": "LevelStreamingAlwaysLoaded'BrandsHatch:LevelStreamingAlwaysLoaded_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.6"
+      },
+      {
+        "ObjectName": "LevelStreamingAlwaysLoaded'BrandsHatch:LevelStreamingAlwaysLoaded_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.7"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.9"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.35"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_6'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.36"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_11'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.12"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_12'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.13"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_13'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.14"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_14'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.15"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_8'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.38"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_15'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.16"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_16'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.17"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_17'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.18"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_18'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.19"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_19'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.20"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_20'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.22"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_21'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.23"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_23'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.25"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_24'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.26"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_25'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.27"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_26'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.28"
+      },
+      {
+        "ObjectName": "LevelStreamingAlwaysLoaded'BrandsHatch:LevelStreamingAlwaysLoaded_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.8"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_22'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.24"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_27'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.29"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_28'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.30"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_29'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.31"
+      },
+      {
+        "ObjectName": "LevelStreamingDynamic'BrandsHatch:LevelStreamingDynamic_30'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.33"
+      }
+    ]
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'BrandsHatch:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.5"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemConfig'BrandsHatch:PersistentLevel.WorldSettings_1.NavigationSystemConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.41"
+      },
+      "BookmarkArray": [
+        {
+          "ObjectName": "BookMark'BrandsHatch:PersistentLevel.WorldSettings_1.BookMark_0'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/BrandsHatch.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

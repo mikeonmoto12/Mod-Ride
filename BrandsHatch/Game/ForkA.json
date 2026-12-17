@@ -1,0 +1,1685 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "ForkA_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA",
+    "SuperStruct": {
+      "ObjectName": "Class'LevelScriptActor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "ClassFlags": "CLASS_Config | CLASS_Optional | CLASS_NotPlaceable | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "ForkA_C'Default__ForkA_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.1"
+    }
+  },
+  {
+    "Type": "ForkA_C",
+    "Name": "Default__ForkA_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.ForkA_C'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA"
+  },
+  {
+    "Type": "ForkA_C",
+    "Name": "ForkA_C_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.ForkA_C'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Template": {
+      "ObjectName": "ForkA_C'Default__ForkA_C'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.1"
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'ForkA'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.44"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'ForkA:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.4"
+      },
+      "LevelScriptActor": {
+        "ObjectName": "ForkA_C'ForkA:PersistentLevel.ForkA_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.2"
+      },
+      "LevelBuildDataId": "C79C94E7-49919DCD-8B3F208F-A40EF53E",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'ForkA:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.45"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'ForkA:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.45"
+      },
+      null,
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone01_4'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.6"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.7"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone3'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.11"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone4'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.19"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone5'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.20"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone6'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.21"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone7'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.22"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone8'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.23"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone9'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.24"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone27_16'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.8"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone28'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.9"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone29'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.10"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone30'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.12"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone31'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.13"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone32'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.14"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone33'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.15"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone35'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.16"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone36'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.17"
+      },
+      {
+        "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone37'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.18"
+      },
+      {
+        "ObjectName": "ForkA_C'ForkA:PersistentLevel.ForkA_C_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.2"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'ForkA:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.4"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": {
+      "ObjectName": "ForkA_C'ForkA:PersistentLevel.ForkA_C_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.2"
+    },
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "DFA3A7FA-4D3471A2-769F8EB5-A38A2485",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'ForkA:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.45"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone01_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone01_4.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.25"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone01_4.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.25"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.26"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.26"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone27_16",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone27_16.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.27"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone27_16.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.27"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone28",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone28.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.28"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone28.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.28"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone29",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone29.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.29"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone29.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.29"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone3.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.30"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone3.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.30"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone30",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone30.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.31"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone30.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.31"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone31",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone31.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.32"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone31.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.32"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone32",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone32.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.33"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone32.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.33"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone33",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone33.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.34"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone33.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.34"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone35",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone35.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.35"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone35.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.35"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone36",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone36.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.36"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone36.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.36"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone37",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone37.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.37"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone37.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.37"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone4.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.38"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone4.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.38"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.39"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone5.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.39"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone6.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.40"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone6.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.40"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone7",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone7.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.41"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone7.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.41"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone8.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.42"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone8.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.42"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "SM_cone9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone9.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.43"
+      },
+      "bCanBeDamaged": true,
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'ForkA:PersistentLevel.SM_cone9.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.43"
+      },
+      "Tags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone01_4'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.6"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -7777.193,
+        "Y": 25861.008,
+        "Z": 1399.5392
+      },
+      "RelativeRotation": {
+        "Pitch": 2.2806683,
+        "Yaw": 8.80838,
+        "Roll": 2.0481799
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.7"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -7580.3887,
+        "Y": 25759.766,
+        "Z": 1411.7518
+      },
+      "RelativeRotation": {
+        "Pitch": 2.2925255,
+        "Yaw": 8.808943,
+        "Roll": 2.3612893
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone27_16'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.8"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3804.3245,
+        "Y": 30832.807,
+        "Z": 2171.3608
+      },
+      "RelativeRotation": {
+        "Pitch": -3.1028183,
+        "Yaw": 156.86443,
+        "Roll": 2.0527997
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone28'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.9"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3704.4546,
+        "Y": 31035.016,
+        "Z": 2168.2402
+      },
+      "RelativeRotation": {
+        "Pitch": -3.206801,
+        "Yaw": 156.93456,
+        "Roll": 2.2921152
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone29'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.10"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3605.7754,
+        "Y": 31300.254,
+        "Z": 2167.8115
+      },
+      "RelativeRotation": {
+        "Pitch": -1.6202807,
+        "Yaw": 130.29062,
+        "Roll": 3.8667107
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.11"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -7379.8364,
+        "Y": 25641.264,
+        "Z": 1427.801
+      },
+      "RelativeRotation": {
+        "Pitch": 3.252174,
+        "Yaw": -45.837654,
+        "Roll": -0.50179154
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone30'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.12"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3540.349,
+        "Y": 31507.658,
+        "Z": 2166.5618
+      },
+      "RelativeRotation": {
+        "Pitch": -3.0416744,
+        "Yaw": 156.924,
+        "Roll": 2.6176214
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone31'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.13"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3466.354,
+        "Y": 31695.002,
+        "Z": 2167.7346
+      },
+      "RelativeRotation": {
+        "Pitch": -0.7390811,
+        "Yaw": 124.3213,
+        "Roll": 4.691238
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone32'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.14"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3383.0994,
+        "Y": 31918.51,
+        "Z": 2167.903
+      },
+      "RelativeRotation": {
+        "Pitch": -3.7727418,
+        "Yaw": 210.56743,
+        "Roll": -0.91014916
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone33'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.15"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3279.1267,
+        "Y": 32151.361,
+        "Z": 2166.688
+      },
+      "RelativeRotation": {
+        "Pitch": -4.683446,
+        "Yaw": 183.83838,
+        "Roll": 0.9240508
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone35'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.16"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3190.9485,
+        "Y": 32362.96,
+        "Z": 2166.2092
+      },
+      "RelativeRotation": {
+        "Pitch": -2.84323,
+        "Yaw": 156.97205,
+        "Roll": 2.764883
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone36'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.17"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3108.0327,
+        "Y": 32556.895,
+        "Z": 2165.608
+      },
+      "RelativeRotation": {
+        "Pitch": -2.843237,
+        "Yaw": 156.97206,
+        "Roll": 2.7648833
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone37'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.18"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": 3005.9133,
+        "Y": 32775.395,
+        "Z": 2163.9502
+      },
+      "RelativeRotation": {
+        "Pitch": -3.4030528,
+        "Yaw": 156.94052,
+        "Roll": 3.6771743
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone4'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.19"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -7169.126,
+        "Y": 25471.416,
+        "Z": 1446.704
+      },
+      "RelativeRotation": {
+        "Pitch": -1.0227251,
+        "Yaw": 60.705257,
+        "Roll": 3.8498132
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone5'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.20"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -7006.734,
+        "Y": 25317.715,
+        "Z": 1463.0698
+      },
+      "RelativeRotation": {
+        "Pitch": 2.7252452,
+        "Yaw": 8.83372,
+        "Roll": 2.8361213
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone6'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.21"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -6835.764,
+        "Y": 25207.271,
+        "Z": 1477.9825
+      },
+      "RelativeRotation": {
+        "Pitch": 2.7840943,
+        "Yaw": 8.837283,
+        "Roll": 2.8200455
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone7'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.22"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -6656.1016,
+        "Y": 25053.396,
+        "Z": 1493.0693
+      },
+      "RelativeRotation": {
+        "Pitch": 0.9773522,
+        "Yaw": 8.741636,
+        "Roll": 3.1565409
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone8'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.23"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -6496.165,
+        "Y": 24908.812,
+        "Z": 1505.6901
+      },
+      "RelativeRotation": {
+        "Pitch": 2.721796,
+        "Yaw": 8.80012,
+        "Roll": 2.9678984
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'ForkA:PersistentLevel.SM_cone9'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.24"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SM_cone01'",
+        "ObjectPath": "ride4/Content/assets/graphics/objects/Fornitures/Urban_Fornitures/SM_cone_01/static_meshes/SM_cone01.1"
+      },
+      "bUseDefaultCollision": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_PhysicsBody",
+        "bSimulatePhysics": true,
+        "bOverrideMass": true,
+        "bStartAwake": false,
+        "CollisionProfileName": "Custom",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Ignore"
+            }
+          ]
+        },
+        "MassInKgOverride": 1.0,
+        "MassScale": 0.7,
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -6325.6377,
+        "Y": 24748.95,
+        "Z": 1520.8129
+      },
+      "RelativeRotation": {
+        "Pitch": 3.1455235,
+        "Yaw": -78.02902,
+        "Roll": -2.5064874
+      },
+      "Mobility": "EComponentMobility::Movable",
+      "ComponentTags": [
+        "CollidableObject"
+      ]
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "ForkA",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA",
+    "PersistentLevel": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'ForkA:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.3"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'ForkA:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/ForkA.5"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

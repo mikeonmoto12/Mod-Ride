@@ -1,0 +1,443 @@
+[
+  {
+    "Type": "ChallengeEndMarkerBP_C",
+    "Name": "ChallengeEndMarkerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Gameplay/Challenge/ChallengeEndMarkerBP.ChallengeEndMarkerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_1:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.4"
+    },
+    "Template": {
+      "ObjectName": "ChallengeEndMarkerBP_C'Default__ChallengeEndMarkerBP_C'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeEndMarkerBP.2"
+    },
+    "Properties": {
+      "RightEdge": {
+        "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.RightEdge'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.3"
+      },
+      "LeftEdge": {
+        "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.LeftEdge'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.2"
+      },
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.7"
+      },
+      "LeftEdgeOffset": 500.0,
+      "RightEdgeOffset": 500.0,
+      "LeftEdgeMesh": {
+        "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.LeftEdge'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.2"
+      },
+      "RightEdgeMesh": {
+        "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.RightEdge'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.3"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.7"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.7"
+        },
+        {
+          "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.LeftEdge'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.2"
+        },
+        {
+          "ObjectName": "IgnitionStaticMeshComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.RightEdge'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.3"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ChallengeStartMakerBP_C",
+    "Name": "ChallengeStartMakerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.ChallengeStartMakerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_1:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.4"
+    },
+    "Template": {
+      "ObjectName": "ChallengeStartMakerBP_C'Default__ChallengeStartMakerBP_C'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeStartMakerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.8"
+      },
+      "EndAutodriveLocation": {
+        "X": 22290.16,
+        "Y": -11452.988,
+        "Z": -440.0
+      },
+      "SpawnPoints": [
+        {
+          "Location": {
+            "X": -5.5549154,
+            "Y": -11.925997,
+            "Z": -10.0
+          },
+          "bFollowSpline": true
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeStartMakerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.8"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeStartMakerBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.8"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "IgnitionStaticMeshComponent",
+    "Name": "LeftEdge",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "ChallengeEndMarkerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.0"
+    },
+    "Template": {
+      "ObjectName": "IgnitionStaticMeshComponent'ChallengeEndMarkerBP_C:LeftEdge_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeEndMarkerBP.3"
+    },
+    "Properties": {
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "AttachParent": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.7"
+      },
+      "RelativeLocation": {
+        "X": 0.0009460449,
+        "Y": -500.00003,
+        "Z": -67.11182
+      },
+      "RelativeRotation": {
+        "Pitch": -2.6348479,
+        "Yaw": -179.99998,
+        "Roll": 3.4221824E-08
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "IgnitionStaticMeshComponent",
+    "Name": "RightEdge",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionStaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "ChallengeEndMarkerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.0"
+    },
+    "Template": {
+      "ObjectName": "IgnitionStaticMeshComponent'ChallengeEndMarkerBP_C:RightEdge_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeEndMarkerBP.4"
+    },
+    "Properties": {
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "AttachParent": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.7"
+      },
+      "RelativeLocation": {
+        "X": 0.0010070801,
+        "Y": 499.99982,
+        "Z": -10.27002
+      },
+      "RelativeRotation": {
+        "Pitch": -4.2734237,
+        "Yaw": 0.0,
+        "Roll": 0.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'CH_TimeAttack_1'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.9"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'CH_TimeAttack_1:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.5"
+      },
+      "LevelBuildDataId": "710F0AB9-4BE51BA2-EFCCD393-BD8709CD",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'CH_TimeAttack_1:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.10"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'CH_TimeAttack_1:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.10"
+      },
+      null,
+      {
+        "ObjectName": "ChallengeStartMakerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeStartMakerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.1"
+      },
+      {
+        "ObjectName": "ChallengeEndMarkerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.0"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'CH_TimeAttack_1:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.5"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_1:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.4"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "60A7C67E-44B63515-2F4412AA-AB526CD6",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'CH_TimeAttack_1:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.10"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ChallengeEndMarkerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeEndMarkerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.0"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'ChallengeEndMarkerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeEndMarkerBP.5"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -3863.7576,
+        "Y": 14507.085,
+        "Z": 2303.6155
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -75.99988,
+        "Roll": 0.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        },
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeRotation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ChallengeStartMakerBP_C'CH_TimeAttack_1:PersistentLevel.ChallengeStartMakerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.1"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'ChallengeStartMakerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": 22816.445,
+        "Y": -4643.256,
+        "Z": 3101.6885
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 150.00012,
+        "Roll": 0.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        },
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeRotation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "CH_TimeAttack_1",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1",
+    "PersistentLevel": {
+      "ObjectName": "Level'CH_TimeAttack_1:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.4"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_1:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.4"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'CH_TimeAttack_1:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_1.6"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

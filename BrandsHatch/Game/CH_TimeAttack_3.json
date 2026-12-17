@@ -1,0 +1,251 @@
+[
+  {
+    "Type": "ChallengeStartMakerBP_C",
+    "Name": "ChallengeStartMakerBP5_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.ChallengeStartMakerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_3:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.1"
+    },
+    "Template": {
+      "ObjectName": "ChallengeStartMakerBP_C'Default__ChallengeStartMakerBP_C'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_3:PersistentLevel.ChallengeStartMakerBP5_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.4"
+      },
+      "EndAutodriveLocation": {
+        "X": -7330.0,
+        "Y": 26680.0,
+        "Z": -600.0
+      },
+      "SpawnPoints": [
+        {
+          "Location": {
+            "X": -10.0,
+            "Y": 0.0,
+            "Z": 30.0
+          },
+          "bFollowSpline": true
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'CH_TimeAttack_3:PersistentLevel.ChallengeStartMakerBP5_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.4"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'CH_TimeAttack_3:PersistentLevel.ChallengeStartMakerBP5_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.4"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'CH_TimeAttack_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.5"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'CH_TimeAttack_3:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.2"
+      },
+      "LevelBuildDataId": "289AC6B2-40DC6003-4DD3B0BE-437E2F97",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'CH_TimeAttack_3:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.6"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'CH_TimeAttack_3:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.6"
+      },
+      null,
+      {
+        "ObjectName": "ChallengeStartMakerBP_C'CH_TimeAttack_3:PersistentLevel.ChallengeStartMakerBP5_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.0"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'CH_TimeAttack_3:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.2"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_3:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.1"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "10ECE82B-4A69C45C-56EE2A81-E3CEEDC8",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'CH_TimeAttack_3:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.6"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ChallengeStartMakerBP_C'CH_TimeAttack_3:PersistentLevel.ChallengeStartMakerBP5_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.0"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'ChallengeStartMakerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/Challenge/ChallengeStartMakerBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -13190.0,
+        "Y": -10670.0,
+        "Z": 1390.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "CH_TimeAttack_3",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3",
+    "PersistentLevel": {
+      "ObjectName": "Level'CH_TimeAttack_3:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.1"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'CH_TimeAttack_3:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.1"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'CH_TimeAttack_3:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/BrandsHatch/Game/CH_TimeAttack_3.3"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]
