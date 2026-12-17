@@ -1,0 +1,143 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "DummyFiller_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller",
+    "SuperStruct": {
+      "ObjectName": "Class'DebugPageFiller'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "ClassFlags": "CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_EditInlineNew | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    }
+  },
+  {
+    "Type": "DummyFiller_C",
+    "Name": "Default__DummyFiller_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.DummyFiller_C'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller",
+    "Properties": {
+      "DebugData": [
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.2"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_1'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.3"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_2'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.4"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_3'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.5"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_4'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.6"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyFiller_C:DebugItemModel_5'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.7"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_0",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag1",
+      "Key": "Smucinare"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_1",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag1",
+      "Key": "Alibrando"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_2",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag1",
+      "Key": "Cuccurucù"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_3",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag2",
+      "Key": "Mucillaggine"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_4",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag3",
+      "Key": "Semenza"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_5",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyFiller_C'Default__DummyFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyFiller.1"
+    },
+    "Properties": {
+      "Tag": "Tag3",
+      "Key": "Moffetta"
+    }
+  }
+]

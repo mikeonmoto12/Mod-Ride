@@ -1,0 +1,4896 @@
+[
+  {
+    "Type": "Function",
+    "Name": "ExecuteUbergraph_BridgestoneSelectionPageBP",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "ChildProperties": [
+      {
+        "Type": "IntProperty",
+        "Name": "EntryPoint",
+        "Flags": "RF_Public",
+        "ElementSize": 4,
+        "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "CallFunc_PlayAnimation_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyClass": {
+          "ObjectName": "Class'UMGSequencePlayer'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "NameProperty",
+        "Name": "K2Node_Event_Key",
+        "Flags": "RF_Public",
+        "ElementSize": 12
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "CallFunc_GetCurrentItem_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyClass": {
+          "ObjectName": "Class'SelectionDomainItem'",
+          "ObjectPath": "/Script/ignitionumg"
+        }
+      },
+      {
+        "Type": "StrProperty",
+        "Name": "CallFunc_Conv_NameToString_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 16
+      },
+      {
+        "Type": "IntProperty",
+        "Name": "CallFunc_CountItems_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 4
+      },
+      {
+        "Type": "BoolProperty",
+        "Name": "CallFunc_InRange_IntInt_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "FieldSize": 1,
+        "ByteOffset": 0,
+        "ByteMask": 1,
+        "FieldMask": 255,
+        "BoolSize": 1,
+        "bIsNativeBool": true
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "K2Node_CustomEvent_Button",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyFlags": "InstancedReference",
+        "PropertyClass": {
+          "ObjectName": "Class'IgnitionButtonUserWidget'",
+          "ObjectPath": "/Script/ignitionumg"
+        }
+      }
+    ],
+    "FunctionFlags": "FUNC_Final | FUNC_UbergraphFunction"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnEnd",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'BridgestonePage:OnEnd'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnPause",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'BridgestonePage:OnPause'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnPlay",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'BridgestonePage:OnPlay'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnClick",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "ChildProperties": [
+      {
+        "Type": "ObjectProperty",
+        "Name": "Button",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference",
+        "PropertyClass": {
+          "ObjectName": "Class'IgnitionButtonUserWidget'",
+          "ObjectPath": "/Script/ignitionumg"
+        }
+      }
+    ],
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "FirstFocus",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'IgnitionWidget:FirstFocus'",
+      "ObjectPath": "/Script/ignitionumg"
+    },
+    "FunctionFlags": "FUNC_BlueprintCosmetic | FUNC_Event | FUNC_Public | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "Construct",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'UserWidget:Construct'",
+      "ObjectPath": "/Script/UMG"
+    },
+    "FunctionFlags": "FUNC_BlueprintCosmetic | FUNC_Event | FUNC_Public | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnInitialized",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'UserWidget:OnInitialized'",
+      "ObjectPath": "/Script/UMG"
+    },
+    "FunctionFlags": "FUNC_BlueprintCosmetic | FUNC_Event | FUNC_Public | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "BeginExit",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'IgnitionWidget:BeginExit'",
+      "ObjectPath": "/Script/ignitionumg"
+    },
+    "FunctionFlags": "FUNC_BlueprintCosmetic | FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnItemFocused",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "SuperStruct": {
+      "ObjectName": "Function'FocusListPage:OnItemFocused'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "ChildProperties": [
+      {
+        "Type": "NameProperty",
+        "Name": "Key",
+        "Flags": "RF_Public",
+        "ElementSize": 12,
+        "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+      }
+    ],
+    "FunctionFlags": "FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "HandleOnItemFocused",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "ChildProperties": [
+      {
+        "Type": "NameProperty",
+        "Name": "InKey",
+        "Flags": "RF_Public",
+        "ElementSize": 12,
+        "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+      },
+      {
+        "Type": "EnumProperty",
+        "Name": "Temp_byte_Variable",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "Enum": {
+          "ObjectName": "Enum'ESlateVisibility'",
+          "ObjectPath": "/Script/UMG"
+        },
+        "UnderlyingProp": {
+          "Type": "ByteProperty",
+          "Name": "UnderlyingType",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "Enum": null
+        }
+      },
+      {
+        "Type": "EnumProperty",
+        "Name": "Temp_byte_Variable_1",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "Enum": {
+          "ObjectName": "Enum'ESlateVisibility'",
+          "ObjectPath": "/Script/UMG"
+        },
+        "UnderlyingProp": {
+          "Type": "ByteProperty",
+          "Name": "UnderlyingType",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "Enum": null
+        }
+      },
+      {
+        "Type": "BoolProperty",
+        "Name": "Temp_bool_Variable",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "FieldSize": 1,
+        "ByteOffset": 0,
+        "ByteMask": 1,
+        "FieldMask": 255,
+        "BoolSize": 1,
+        "bIsNativeBool": true
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "CallFunc_GetCurrentItem_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyClass": {
+          "ObjectName": "Class'SelectionDomainItem'",
+          "ObjectPath": "/Script/ignitionumg"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "K2Node_DynamicCast_AsBridgestone_Item_Model",
+        "Flags": "RF_Public",
+        "ElementSize": 8,
+        "PropertyClass": {
+          "ObjectName": "Class'BridgestoneItemModel'",
+          "ObjectPath": "/Script/ride4"
+        }
+      },
+      {
+        "Type": "BoolProperty",
+        "Name": "K2Node_DynamicCast_bSuccess",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "FieldSize": 1,
+        "ByteOffset": 0,
+        "ByteMask": 1,
+        "FieldMask": 255,
+        "BoolSize": 1,
+        "bIsNativeBool": true
+      },
+      {
+        "Type": "TextProperty",
+        "Name": "CallFunc_GetTitle_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 24
+      },
+      {
+        "Type": "SoftObjectProperty",
+        "Name": "CallFunc_GetImagePtr_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 48,
+        "PropertyClass": {
+          "ObjectName": "Class'Texture2D'",
+          "ObjectPath": "/Script/Engine"
+        }
+      },
+      {
+        "Type": "StrProperty",
+        "Name": "CallFunc_Conv_NameToString_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 16
+      },
+      {
+        "Type": "TextProperty",
+        "Name": "CallFunc_GetCaption_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 24
+      },
+      {
+        "Type": "TextProperty",
+        "Name": "CallFunc_GetDescription_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 24
+      },
+      {
+        "Type": "BoolProperty",
+        "Name": "CallFunc_EqualEqual_NameName_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "FieldSize": 1,
+        "ByteOffset": 0,
+        "ByteMask": 1,
+        "FieldMask": 255,
+        "BoolSize": 1,
+        "bIsNativeBool": true
+      },
+      {
+        "Type": "TextProperty",
+        "Name": "CallFunc_GetSubtitle_ReturnValue",
+        "Flags": "RF_Public",
+        "ElementSize": 24
+      },
+      {
+        "Type": "EnumProperty",
+        "Name": "K2Node_Select_Default",
+        "Flags": "RF_Public",
+        "ElementSize": 1,
+        "Enum": {
+          "ObjectName": "Enum'ESlateVisibility'",
+          "ObjectPath": "/Script/UMG"
+        },
+        "UnderlyingProp": {
+          "Type": "ByteProperty",
+          "Name": "UnderlyingType",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "Enum": null
+        }
+      }
+    ],
+    "FunctionFlags": "FUNC_Public | FUNC_HasDefaults | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "InitializeWidget",
+    "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Function'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "FunctionFlags": "FUNC_Public | FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "WidgetBlueprintGeneratedClass",
+    "Name": "BridgestoneSelectionPageBP_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WidgetBlueprintGeneratedClass'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP",
+    "Properties": {
+      "WidgetTree": {
+        "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+      },
+      "bClassRequiresNativeTick": true,
+      "Animations": [
+        {
+          "ObjectName": "WidgetAnimation'BridgestoneSelectionPageBP_C:EnterAnimation_INST'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.75"
+        }
+      ],
+      "UberGraphFunction": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:ExecuteUbergraph_BridgestoneSelectionPageBP'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.0"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'BridgestonePage'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:InitializeWidget'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.11"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:HandleOnItemFocused'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.10"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnItemFocused'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.9"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:BeginExit'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.8"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnInitialized'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.7"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:Construct'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.6"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:FirstFocus'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.5"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnClick'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.4"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnPlay'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.3"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnPause'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.2"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnEnd'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.1"
+      },
+      {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:ExecuteUbergraph_BridgestoneSelectionPageBP'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.0"
+      }
+    ],
+    "ChildProperties": [
+      {
+        "Type": "StructProperty",
+        "Name": "UberGraphFrame",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 16,
+        "PropertyFlags": "Transient | DuplicateTransient",
+        "Struct": {
+          "ObjectName": "ScriptStruct'PointerToUberGraphFrame'",
+          "ObjectPath": "/Script/Engine"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "EnterAnimation",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Transient | RepSkip",
+        "PropertyClass": {
+          "ObjectName": "Class'WidgetAnimation'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "BkgGrey",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'Image'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "BridgestoneDescriptionWidgetBP",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneDescriptionWidgetBP_C'",
+          "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/BridgestoneDescriptionWidgetBP.0"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "Left",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'Image'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "ManufacturerLogo",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'DynamicImage'",
+          "ObjectPath": "/Script/ignitionumg"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "NavbarOverlayWidget",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'NavbarOverlayWidget_C'",
+          "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/NavbarOverlayWidget.2"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "PlayStopButton",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'ButtonNavigationBP_C'",
+          "ObjectPath": "ride4/Content/assets/ui/Widgets/Buttons/ButtonNavigationBP.6"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "ProgressBar",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'ProgressBar'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "Right",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'Image'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "ScrollListCanvasPanel",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'CanvasPanel'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "VideoCanvas",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'CanvasPanel'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "VideoMediaPlayerWidget",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "WidgetBlueprintGeneratedClass'VideoMediaPlayerWidget_C'",
+          "ObjectPath": "ride4/Content/assets/ui/Widgets/VideoPlayers/VideoMediaPlayerWidget.4"
+        }
+      },
+      {
+        "Type": "ObjectProperty",
+        "Name": "VideoPreviewImage",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | ExportObject | InstancedReference | RepSkip | PersistentInstance",
+        "PropertyClass": {
+          "ObjectName": "Class'Image'",
+          "ObjectPath": "/Script/UMG"
+        }
+      },
+      {
+        "Type": "BoolProperty",
+        "Name": "bIsFocusBike",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 1,
+        "PropertyFlags": "Edit | BlueprintVisible | DisableEditOnInstance",
+        "FieldSize": 1,
+        "ByteOffset": 0,
+        "ByteMask": 1,
+        "FieldMask": 255,
+        "BoolSize": 1,
+        "bIsNativeBool": true
+      }
+    ],
+    "FuncMap": {
+      "ExecuteUbergraph_BridgestoneSelectionPageBP": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:ExecuteUbergraph_BridgestoneSelectionPageBP'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.0"
+      },
+      "OnEnd": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnEnd'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.1"
+      },
+      "OnPause": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnPause'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.2"
+      },
+      "OnPlay": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnPlay'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.3"
+      },
+      "OnClick": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnClick'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.4"
+      },
+      "FirstFocus": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:FirstFocus'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.5"
+      },
+      "Construct": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:Construct'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.6"
+      },
+      "OnInitialized": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnInitialized'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.7"
+      },
+      "BeginExit": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:BeginExit'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.8"
+      },
+      "OnItemFocused": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:OnItemFocused'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.9"
+      },
+      "HandleOnItemFocused": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:HandleOnItemFocused'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.10"
+      },
+      "InitializeWidget": {
+        "ObjectName": "Function'BridgestoneSelectionPageBP_C:InitializeWidget'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.11"
+      }
+    },
+    "ClassFlags": "CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_EditInlineNew | CLASS_CompiledFromBlueprint | CLASS_DefaultToInstanced | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "BridgestoneSelectionPageBP_C'Default__BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.13"
+    }
+  },
+  {
+    "Type": "BridgestoneSelectionPageBP_C",
+    "Name": "Default__BridgestoneSelectionPageBP_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.BridgestoneSelectionPageBP_C'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP",
+    "Properties": {
+      "UberGraphFrame": {},
+      "FillerClass": {
+        "ObjectName": "Class'BridgestoneFiller'",
+        "ObjectPath": "/Script/ride4"
+      },
+      "TagFillerClass": {
+        "ObjectName": "Class'BridgestonePageTagFiller'",
+        "ObjectPath": "/Script/ride4"
+      },
+      "bHasBackNavigationButton": true,
+      "bHasScriptImplementedTick": false,
+      "bHasScriptImplementedPaint": false
+    }
+  },
+  {
+    "Type": "BackgroundBlur",
+    "Name": "BackgroundBlur",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BackgroundBlur'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "BlurStrength": 15.0,
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.40"
+      }
+    }
+  },
+  {
+    "Type": "BackgroundBlur",
+    "Name": "BackgroundBlur_862",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BackgroundBlur'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "BlurStrength": 20.0,
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_8'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.39"
+      }
+    }
+  },
+  {
+    "Type": "Border",
+    "Name": "Border_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Border'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "HorizontalAlignment": "HAlign_Left",
+      "VerticalAlignment": "VAlign_Top",
+      "Padding": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "BrushColor": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Slots": [
+        {
+          "ObjectName": "BorderSlot'BridgestoneSelectionPageBP_C:WidgetTree.Border_3.BorderSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.18"
+        }
+      ],
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_184.CanvasPanelSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.31"
+      },
+      "Visibility": "ESlateVisibility::HitTestInvisible"
+    }
+  },
+  {
+    "Type": "Border",
+    "Name": "Navbar",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Border'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "HorizontalAlignment": "HAlign_Right",
+      "Padding": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "BrushColor": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.0,
+        "Hex": "FFFFFF"
+      },
+      "Slots": [
+        {
+          "ObjectName": "BorderSlot'BridgestoneSelectionPageBP_C:WidgetTree.Navbar.BorderSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.19"
+        }
+      ],
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_4'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.45"
+      },
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "BorderSlot",
+    "Name": "BorderSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BorderSlot'",
+    "Outer": {
+      "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Border_3'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.16"
+    },
+    "Properties": {
+      "Padding": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "HorizontalAlignment": "HAlign_Left",
+      "VerticalAlignment": "VAlign_Top",
+      "Parent": {
+        "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Border_3'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.16"
+      },
+      "Content": {
+        "ObjectName": "DynamicImage'BridgestoneSelectionPageBP_C:WidgetTree.ManufacturerLogo'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.47"
+      }
+    }
+  },
+  {
+    "Type": "BorderSlot",
+    "Name": "BorderSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BorderSlot'",
+    "Outer": {
+      "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Navbar'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.17"
+    },
+    "Properties": {
+      "Padding": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "HorizontalAlignment": "HAlign_Right",
+      "Parent": {
+        "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Navbar'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.17"
+      },
+      "Content": {
+        "ObjectName": "NavbarOverlayWidget_C'BridgestoneSelectionPageBP_C:WidgetTree.NavbarOverlayWidget'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.69"
+      }
+    }
+  },
+  {
+    "Type": "BridgestoneDescriptionWidgetBP_C",
+    "Name": "BridgestoneDescriptionWidgetBP",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/Commons/BridgestoneDescriptionWidgetBP.BridgestoneDescriptionWidgetBP_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "BridgestoneDescriptionWidgetBP_C'Default__BridgestoneDescriptionWidgetBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/BridgestoneDescriptionWidgetBP.1"
+    },
+    "Properties": {
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_1'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.27"
+      }
+    }
+  },
+  {
+    "Type": "ButtonNavigationBP_C",
+    "Name": "PlayStopButton",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/Buttons/ButtonNavigationBP.ButtonNavigationBP_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "ButtonNavigationBP_C'Default__ButtonNavigationBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/Buttons/ButtonNavigationBP.7"
+    },
+    "Properties": {
+      "ButtonConfigurationKey": "PlayVideo",
+      "NavigationButtonConfiguration": {
+        "InputActionName": "NavBarConfirm"
+      },
+      "ButtonConfiguration": {
+        "Action": "PlayVideo",
+        "Text": {
+          "Namespace": "",
+          "Key": "D894E71549AB7940A6C0CD8042FFF2C7",
+          "SourceString": "NAVBAR_PLAYBACK_PLAY",
+          "LocalizedString": "NAVBAR_PLAYBACK_PLAY"
+        },
+        "Style": {
+          "Normal": {
+            "DrawAs": "ESlateBrushDrawType::NoDrawType"
+          },
+          "Hovered": {
+            "DrawAs": "ESlateBrushDrawType::NoDrawType"
+          },
+          "Pressed": {
+            "DrawAs": "ESlateBrushDrawType::NoDrawType"
+          },
+          "PressedSlateSoundId": "Confirm"
+        },
+        "ButtonId": "PlayVideo"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanel",
+    "Name": "CanvasPanel_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanel'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Slots": [
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_2'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.28"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_4'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.30"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.26"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_1'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.27"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_3'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.29"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "CanvasPanel",
+    "Name": "CanvasPanel_184",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanel'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Slots": [
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_184.CanvasPanelSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.31"
+        }
+      ],
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_4'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.30"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanel",
+    "Name": "ScrollListCanvasPanel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanel'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Slots": [
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_8'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.39"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_6'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.38"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.32"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_15'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.33"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_5'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.37"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_19'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.34"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_23'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.36"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_21'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.35"
+        }
+      ],
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.26"
+      },
+      "bIsVariable": true
+    }
+  },
+  {
+    "Type": "CanvasPanel",
+    "Name": "VideoCanvas",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanel'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Slots": [
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.40"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_1'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.41"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_3'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.44"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_6'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.46"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_10'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.42"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_2'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.43"
+        },
+        {
+          "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_4'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.45"
+        }
+      ],
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_3'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.29"
+      },
+      "bIsVariable": true,
+      "Visibility": "ESlateVisibility::Hidden"
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": 394.0,
+          "Right": 1847.0,
+          "Bottom": 219.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      },
+      "Content": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": -80.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "bAutoSize": true,
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      },
+      "Content": {
+        "ObjectName": "BridgestoneDescriptionWidgetBP_C'BridgestoneSelectionPageBP_C:WidgetTree.BridgestoneDescriptionWidgetBP'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.20"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 1920.0,
+          "Bottom": 1080.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      },
+      "Content": {
+        "ObjectName": "PageOverpintWidgetBP_C'BridgestoneSelectionPageBP_C:WidgetTree.BackButtonNavigationBar'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.70"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": -137.0,
+          "Right": 1280.0,
+          "Bottom": 720.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      },
+      "Content": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 1920.0,
+          "Bottom": 1080.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      },
+      "Content": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_184'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.23"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_184'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.23"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": -86.0,
+          "Top": 91.0,
+          "Right": 1670.0,
+          "Bottom": 194.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.0
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_184'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.23"
+      },
+      "Content": {
+        "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Border_3'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.16"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": 2.0,
+          "Right": 1842.0,
+          "Bottom": 35.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.0
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "ScrollListItemSelectionTabBarWidget_C'BridgestoneSelectionPageBP_C:WidgetTree.TagsListView'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.72"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_15",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": 8.0,
+          "Right": 8.0,
+          "Bottom": 2.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.0,
+            "Y": 1.0
+          },
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 1.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Bottom'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.50"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_19",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": 0.6428571,
+          "Top": 34.0,
+          "Right": 1843.0,
+          "Bottom": 186.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.0
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "ScrollListItemSelectionWidgetBP_C'BridgestoneSelectionPageBP_C:WidgetTree.FocusListView'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.73"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_21",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": 37.0,
+          "Right": 8.0,
+          "Bottom": 0.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 1.0,
+            "Y": 0.0
+          },
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 1.0,
+          "Y": 1.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Right'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.52"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_23",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Top": 37.0,
+          "Right": 8.0,
+          "Bottom": 0.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 0.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 0.0,
+          "Y": 1.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Left'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.51"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 1847.0,
+          "Bottom": 37.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.0
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Top'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.54"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": 1.0,
+          "Top": 2.0,
+          "Right": 1.0,
+          "Bottom": 182.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.BkgGrey'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.49"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": 2.0,
+          "Top": 2.0,
+          "Right": 2.0,
+          "Bottom": 2.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.24"
+      },
+      "Content": {
+        "ObjectName": "BackgroundBlur'BridgestoneSelectionPageBP_C:WidgetTree.BackgroundBlur_862'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.15"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 0.0,
+          "Bottom": 0.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "BackgroundBlur'BridgestoneSelectionPageBP_C:WidgetTree.BackgroundBlur'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.14"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 0.0,
+          "Bottom": 0.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Bkg_1'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.48"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_10",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 1280.0,
+          "Bottom": 720.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.VideoPreviewImage'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.55"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": -2.0,
+          "Top": -2.0,
+          "Right": -2.0,
+          "Bottom": -2.0
+        },
+        "Anchors": {
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "Image'BridgestoneSelectionPageBP_C:WidgetTree.Stroke'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.53"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 1280.0,
+          "Bottom": 720.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "VideoMediaPlayerWidget_C'BridgestoneSelectionPageBP_C:WidgetTree.VideoMediaPlayerWidget'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.74"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Left": 10.0,
+          "Top": 385.0,
+          "Right": 1260.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.5,
+            "Y": 0.5
+          },
+          "Maximum": {
+            "X": 0.5,
+            "Y": 0.5
+          }
+        },
+        "Alignment": {
+          "X": 0.5,
+          "Y": 0.5
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "Border'BridgestoneSelectionPageBP_C:WidgetTree.Navbar'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.17"
+      }
+    }
+  },
+  {
+    "Type": "CanvasPanelSlot",
+    "Name": "CanvasPanelSlot_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CanvasPanelSlot'",
+    "Outer": {
+      "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+    },
+    "Properties": {
+      "LayoutData": {
+        "Offsets": {
+          "Right": 0.0,
+          "Bottom": 4.0
+        },
+        "Anchors": {
+          "Minimum": {
+            "X": 0.0,
+            "Y": 1.0
+          },
+          "Maximum": {
+            "X": 1.0,
+            "Y": 1.0
+          }
+        },
+        "Alignment": {
+          "X": 0.0,
+          "Y": 1.0
+        }
+      },
+      "Parent": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.25"
+      },
+      "Content": {
+        "ObjectName": "ProgressBar'BridgestoneSelectionPageBP_C:WidgetTree.ProgressBar'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.71"
+      }
+    }
+  },
+  {
+    "Type": "DynamicImage",
+    "Name": "ManufacturerLogo",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DynamicImage'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 562.0,
+          "Y": 150.0
+        },
+        "ResourceObject": {
+          "ObjectName": "Texture2D'Bridgestone_TopLeft'",
+          "ObjectPath": "ride4/Content/assets/ui/Images/Libraries/BikeCustomization/Manufacturer/TopLeft_TGA/Bridgestone_TopLeft.0"
+        }
+      },
+      "Slot": {
+        "ObjectName": "BorderSlot'BridgestoneSelectionPageBP_C:WidgetTree.Border_3.BorderSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.18"
+      },
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Bkg_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 100.0,
+          "Y": 100.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Right": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.061246,
+            "G": 0.061246,
+            "B": 0.061246,
+            "A": 1.0,
+            "Hex": "464646"
+          }
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "ColorAndOpacity": {
+        "R": 1.0,
+        "G": 1.0,
+        "B": 1.0,
+        "A": 0.4,
+        "Hex": "66FFFFFF"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_1'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.41"
+      },
+      "bIsVariable": false,
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "BkgGrey",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "ColorAndOpacity": {
+        "R": 0.061246,
+        "G": 0.061246,
+        "B": 0.061246,
+        "A": 0.8,
+        "Hex": "CC464646"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_6'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.38"
+      },
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Bottom",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 50.0,
+          "Y": 24.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Right": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.198069,
+            "G": 0.198069,
+            "B": 0.198069,
+            "A": 1.0,
+            "Hex": "7B7B7B"
+          }
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_15'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.33"
+      },
+      "bIsVariable": false,
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Left",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 8.0,
+          "Y": 24.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.198069,
+            "G": 0.198069,
+            "B": 0.198069,
+            "A": 1.0,
+            "Hex": "7B7B7B"
+          }
+        },
+        "ResourceObject": {
+          "ObjectName": "Texture2D'StrokeBikeSelectionBigLeft'",
+          "ObjectPath": "ride4/Content/assets/ui/bitmaps/RIDE4/PageResUMG/StrokeBikeSelectionBigLeft.0"
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_23'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.36"
+      },
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Right",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 8.0,
+          "Y": 24.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.198069,
+            "G": 0.198069,
+            "B": 0.198069,
+            "A": 1.0,
+            "Hex": "7B7B7B"
+          }
+        },
+        "ResourceObject": {
+          "ObjectName": "Texture2D'StrokeBikeSelectionBigLeft'",
+          "ObjectPath": "ride4/Content/assets/ui/bitmaps/RIDE4/PageResUMG/StrokeBikeSelectionBigLeft.0"
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_21'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.35"
+      },
+      "RenderTransform": {
+        "Scale": {
+          "X": -1.0,
+          "Y": 1.0
+        }
+      },
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Stroke",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 100.0,
+          "Y": 100.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Right": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.198069,
+            "G": 0.198069,
+            "B": 0.198069,
+            "A": 1.0,
+            "Hex": "7B7B7B"
+          }
+        },
+        "ResourceObject": {
+          "ObjectName": "Texture2D'BorderStroke'",
+          "ObjectPath": "ride4/Content/assets/ui/bitmaps/RIDE4/PageResUMG/BorderStroke.0"
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_2'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.43"
+      },
+      "bIsVariable": false,
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "Top",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Brush": {
+        "ImageSize": {
+          "X": 50.0,
+          "Y": 50.0
+        },
+        "Margin": {
+          "Left": 0.5,
+          "Top": 0.5,
+          "Right": 0.5,
+          "Bottom": 0.5
+        },
+        "TintColor": {
+          "SpecifiedColor": {
+            "R": 0.198069,
+            "G": 0.198069,
+            "B": 0.198069,
+            "A": 1.0,
+            "Hex": "7B7B7B"
+          }
+        },
+        "ResourceObject": {
+          "ObjectName": "Texture2D'StrokeBikeSelectionBig'",
+          "ObjectPath": "ride4/Content/assets/ui/bitmaps/RIDE4/PageResUMG/StrokeBikeSelectionBig.0"
+        },
+        "DrawAs": "ESlateBrushDrawType::Box"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_5'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.37"
+      },
+      "bIsVariable": false,
+      "Visibility": "ESlateVisibility::SelfHitTestInvisible"
+    }
+  },
+  {
+    "Type": "Image",
+    "Name": "VideoPreviewImage",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Image'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_10'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.42"
+      },
+      "Visibility": "ESlateVisibility::Hidden"
+    }
+  },
+  {
+    "Type": "MovieScene",
+    "Name": "EnterAnimation",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieScene'",
+    "Outer": {
+      "ObjectName": "WidgetAnimation'BridgestoneSelectionPageBP_C:EnterAnimation_INST'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.75"
+    },
+    "Properties": {
+      "Possessables": [
+        {
+          "Tags": [],
+          "Guid": "9B3D208F-47AE633F-C55DCAB7-BDF4DC23",
+          "Name": "ScrollListCanvasPanel",
+          "PossessedObjectClass": {
+            "ObjectName": "Class'CanvasPanel'",
+            "ObjectPath": "/Script/UMG"
+          },
+          "ParentGuid": "00000000-00000000-00000000-00000000"
+        },
+        {
+          "Tags": [],
+          "Guid": "65F522A4-4EEFAF55-735C2CA4-076C68E3",
+          "Name": "BridgestoneDescriptionWidgetBP",
+          "PossessedObjectClass": {
+            "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneDescriptionWidgetBP_C'",
+            "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/BridgestoneDescriptionWidgetBP.0"
+          },
+          "ParentGuid": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "ObjectBindings": [
+        {
+          "ObjectGuid": "9B3D208F-47AE633F-C55DCAB7-BDF4DC23",
+          "BindingName": "ScrollListCanvasPanel",
+          "Tracks": [
+            {
+              "ObjectName": "MovieSceneFloatTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0'",
+              "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.68"
+            },
+            {
+              "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1'",
+              "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.59"
+            }
+          ]
+        },
+        {
+          "ObjectGuid": "65F522A4-4EEFAF55-735C2CA4-076C68E3",
+          "BindingName": "BridgestoneDescriptionWidgetBP",
+          "Tracks": [
+            {
+              "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6'",
+              "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.60"
+            }
+          ]
+        }
+      ],
+      "PlaybackRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 0,
+            "Value": {
+              "Value": 21001
+            }
+          }
+        }
+      },
+      "DisplayRate": {
+        "Numerator": 20
+      },
+      "Signature": "F787ABBA-41621913-CA6C66B2-63BDCED2"
+    }
+  },
+  {
+    "Type": "MovieScene2DTransformSection",
+    "Name": "MovieScene2DTransformSection_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieScene2DTransformSection'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.59"
+    },
+    "Properties": {
+      "Translation": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Translation[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 30.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Rotation": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Scale": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Scale[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Shear": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Shear[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Easing": {
+        "EaseIn": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseInFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.61"
+        },
+        "EaseOut": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0.EaseOutFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.62"
+        }
+      },
+      "SectionRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 21000
+            }
+          }
+        }
+      },
+      "Signature": "7233DBAF-4B25FBF0-0A97D9B2-3CB5DD70"
+    }
+  },
+  {
+    "Type": "MovieScene2DTransformSection",
+    "Name": "MovieScene2DTransformSection_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieScene2DTransformSection'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.60"
+    },
+    "Properties": {
+      "Translation": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Translation[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Rotation": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Scale": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Scale[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Shear": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Shear[1]": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 21000
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Easing": {
+        "EaseIn": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0.EaseInFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.63"
+        },
+        "EaseOut": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0.EaseOutFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.64"
+        }
+      },
+      "SectionRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 21000
+            }
+          }
+        }
+      },
+      "Signature": "5B5E7CCC-4EB37218-98EBB781-CBE55A5E"
+    }
+  },
+  {
+    "Type": "MovieScene2DTransformTrack",
+    "Name": "MovieScene2DTransformTrack_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieScene2DTransformTrack'",
+    "Outer": {
+      "ObjectName": "MovieScene'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.56"
+    },
+    "Properties": {
+      "PropertyName": "RenderTransform",
+      "PropertyPath": "RenderTransform",
+      "Sections": [
+        {
+          "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.57"
+        }
+      ],
+      "Signature": "73124D11-4E57514F-D987DE9C-016A3210"
+    }
+  },
+  {
+    "Type": "MovieScene2DTransformTrack",
+    "Name": "MovieScene2DTransformTrack_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieScene2DTransformTrack'",
+    "Outer": {
+      "ObjectName": "MovieScene'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.56"
+    },
+    "Properties": {
+      "PropertyName": "RenderTransform",
+      "PropertyPath": "RenderTransform",
+      "Sections": [
+        {
+          "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.58"
+        }
+      ],
+      "Signature": "8178FEDA-40E30B4F-94DB77A2-9A8A9529"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseInFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.57"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseOutFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.57"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseInFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.58"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseOutFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.58"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseInFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieSceneFloatSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.67"
+    }
+  },
+  {
+    "Type": "MovieSceneBuiltInEasingFunction",
+    "Name": "EaseOutFunction",
+    "Flags": "RF_Public | RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneBuiltInEasingFunction'",
+    "Outer": {
+      "ObjectName": "MovieSceneFloatSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.67"
+    }
+  },
+  {
+    "Type": "MovieSceneFloatSection",
+    "Name": "MovieSceneFloatSection_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneFloatSection'",
+    "Outer": {
+      "ObjectName": "MovieSceneFloatTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.68"
+    },
+    "Properties": {
+      "FloatCurve": {
+        "PreInfinityExtrap": "RCCE_Constant",
+        "PostInfinityExtrap": "RCCE_Constant",
+        "Times": [
+          {
+            "Value": 0
+          },
+          {
+            "Value": 12001
+          }
+        ],
+        "Values": [
+          {
+            "Value": 0.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          },
+          {
+            "Value": 1.0,
+            "Tangent": {
+              "ArriveTangent": 0.0,
+              "LeaveTangent": 0.0,
+              "ArriveTangentWeight": 0.0,
+              "LeaveTangentWeight": 0.0,
+              "TangentWeightMode": 0
+            },
+            "InterpMode": 2,
+            "TangentMode": 0
+          }
+        ],
+        "DefaultValue": 0.0,
+        "bHasDefaultValue": false,
+        "TickResolution": {
+          "Numerator": 60000,
+          "Denominator": 1
+        },
+        "bShowCurve": false,
+        "StructFallback": null
+      },
+      "Easing": {
+        "EaseIn": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseInFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.65"
+        },
+        "EaseOut": {
+          "ObjectName": "MovieSceneBuiltInEasingFunction'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0.EaseOutFunction'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.66"
+        }
+      },
+      "SectionRange": {
+        "Value": {
+          "LowerBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 0
+            }
+          },
+          "UpperBound": {
+            "Type": 1,
+            "Value": {
+              "Value": 21000
+            }
+          }
+        }
+      },
+      "Signature": "691C536D-46A81A1E-E25C62BC-067BE830"
+    }
+  },
+  {
+    "Type": "MovieSceneFloatTrack",
+    "Name": "MovieSceneFloatTrack_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MovieSceneFloatTrack'",
+    "Outer": {
+      "ObjectName": "MovieScene'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.56"
+    },
+    "Properties": {
+      "PropertyName": "RenderOpacity",
+      "PropertyPath": "RenderOpacity",
+      "Sections": [
+        {
+          "ObjectName": "MovieSceneFloatSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.67"
+        }
+      ],
+      "Signature": "F938BD98-41F09607-709300B3-0700F3C1"
+    }
+  },
+  {
+    "Type": "NavbarOverlayWidget_C",
+    "Name": "NavbarOverlayWidget",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/Commons/NavbarOverlayWidget.NavbarOverlayWidget_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "NavbarOverlayWidget_C'Default__NavbarOverlayWidget_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/NavbarOverlayWidget.3"
+    },
+    "Properties": {
+      "NamedSlotBindings": [
+        {
+          "Name": "NamedSlot_11",
+          "Content": {
+            "ObjectName": "ButtonNavigationBP_C'BridgestoneSelectionPageBP_C:WidgetTree.PlayStopButton'",
+            "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.21"
+          }
+        }
+      ],
+      "Slot": {
+        "ObjectName": "BorderSlot'BridgestoneSelectionPageBP_C:WidgetTree.Navbar.BorderSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.19"
+      }
+    }
+  },
+  {
+    "Type": "PageOverpintWidgetBP_C",
+    "Name": "BackButtonNavigationBar",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/Commons/PageOverpintWidgetBP.PageOverpintWidgetBP_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "PageOverpintWidgetBP_C'Default__PageOverpintWidgetBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/Commons/PageOverpintWidgetBP.1"
+    },
+    "Properties": {
+      "bHasLogo": false,
+      "bHasFlowText": false,
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0.CanvasPanelSlot_2'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.28"
+      },
+      "bIsVariable": false
+    }
+  },
+  {
+    "Type": "ProgressBar",
+    "Name": "ProgressBar",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'ProgressBar'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Properties": {
+      "WidgetStyle": {
+        "BackgroundImage": {
+          "ImageSize": {
+            "X": 4.0,
+            "Y": 4.0
+          },
+          "Margin": {
+            "Left": 0.416667,
+            "Top": 0.416667,
+            "Right": 0.416667,
+            "Bottom": 0.416667
+          },
+          "TintColor": {
+            "SpecifiedColor": {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 0.5,
+              "Hex": "7FFFFFFF"
+            }
+          },
+          "ResourceObject": {
+            "ObjectName": "Texture2D'WhitePixel'",
+            "ObjectPath": "ride4/Content/assets/ui/bitmaps/PageResources/Common/WhitePixel.0"
+          }
+        },
+        "FillImage": {
+          "ImageSize": {
+            "X": 1920.0,
+            "Y": 8.0
+          },
+          "Margin": {
+            "Left": 0.416667,
+            "Top": 0.416667,
+            "Right": 0.416667,
+            "Bottom": 0.416667
+          },
+          "ResourceObject": {
+            "ObjectName": "MaterialInstanceConstant'MI_Gradient2ColorsHorizontal'",
+            "ObjectPath": "ride4/Content/assets/ui/Materials/MI_Gradient2ColorsHorizontal.0"
+          }
+        }
+      },
+      "Percent": 0.5,
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_6'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.46"
+      },
+      "Visibility": "ESlateVisibility::HitTestInvisible"
+    }
+  },
+  {
+    "Type": "ScrollListItemSelectionTabBarWidget_C",
+    "Name": "TagsListView",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/ScrollList/ScrollListItemSelectionTabBarWidget.ScrollListItemSelectionTabBarWidget_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "ScrollListItemSelectionTabBarWidget_C'Default__ScrollListItemSelectionTabBarWidget_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/ScrollList/ScrollListItemSelectionTabBarWidget.11"
+    },
+    "Properties": {
+      "HiddenState": "ESlateVisibility::Collapsed",
+      "ButtonsClass": {
+        "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionButtonTabBar_C'",
+        "ObjectPath": "ride4/Content/assets/ui/Widgets/Buttons/BridgestoneSelectionButtonTabBar.13"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.32"
+      }
+    }
+  },
+  {
+    "Type": "ScrollListItemSelectionWidgetBP_C",
+    "Name": "FocusListView",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/ScrollList/ScrollListItemSelectionWidgetBP.ScrollListItemSelectionWidgetBP_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "ScrollListItemSelectionWidgetBP_C'Default__ScrollListItemSelectionWidgetBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/ScrollList/ScrollListItemSelectionWidgetBP.15"
+    },
+    "Properties": {
+      "ButtonsClass": {
+        "ObjectName": "WidgetBlueprintGeneratedClass'ButtonScrollBridgestoneBP_C'",
+        "ObjectPath": "ride4/Content/assets/ui/Widgets/Buttons/ButtonScrollBridgestoneBP.12"
+      },
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.ScrollListCanvasPanel.CanvasPanelSlot_19'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.34"
+      }
+    }
+  },
+  {
+    "Type": "VideoMediaPlayerWidget_C",
+    "Name": "VideoMediaPlayerWidget",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "WidgetBlueprintGeneratedClass'ride4/Content/assets/ui/Widgets/VideoPlayers/VideoMediaPlayerWidget.VideoMediaPlayerWidget_C'",
+    "Outer": {
+      "ObjectName": "WidgetTree'BridgestoneSelectionPageBP_C:WidgetTree'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.76"
+    },
+    "Template": {
+      "ObjectName": "VideoMediaPlayerWidget_C'Default__VideoMediaPlayerWidget_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Widgets/VideoPlayers/VideoMediaPlayerWidget.5"
+    },
+    "Properties": {
+      "EnableListenInput": false,
+      "DestroyAfterMovieEnded": false,
+      "Slot": {
+        "ObjectName": "CanvasPanelSlot'BridgestoneSelectionPageBP_C:WidgetTree.VideoCanvas.CanvasPanelSlot_3'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.44"
+      }
+    }
+  },
+  {
+    "Type": "WidgetAnimation",
+    "Name": "EnterAnimation_INST",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WidgetAnimation'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "Properties": {
+      "MovieScene": {
+        "ObjectName": "MovieScene'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.56"
+      },
+      "AnimationBindings": [
+        {
+          "WidgetName": "ScrollListCanvasPanel",
+          "SlotWidgetName": "None",
+          "AnimationGuid": "9B3D208F-47AE633F-C55DCAB7-BDF4DC23",
+          "bIsRootWidget": false
+        },
+        {
+          "WidgetName": "BridgestoneDescriptionWidgetBP",
+          "SlotWidgetName": "None",
+          "AnimationGuid": "65F522A4-4EEFAF55-735C2CA4-076C68E3",
+          "bIsRootWidget": false
+        }
+      ],
+      "DisplayLabel": "EnterAnimation",
+      "PrecompiledEvaluationTemplate": {
+        "Tracks": [
+          {
+            "Key": {
+              "Value": 0
+            },
+            "Value": {
+              "ObjectBindingID": "9B3D208F-47AE633F-C55DCAB7-BDF4DC23",
+              "EvaluationPriority": 1000,
+              "EvaluationMethod": "EEvaluationMethod::Static",
+              "Segments": {
+                "SegmentIdentifierToIndex": [
+                  0
+                ],
+                "SortedSegments": [
+                  {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 1,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 0,
+                        "Value": {
+                          "Value": 21001
+                        }
+                      }
+                    },
+                    "ID": {
+                      "IdentifierIndex": 0
+                    },
+                    "bAllowEmpty": false,
+                    "Impls": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": "ESectionEvaluationFlags::None"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "SourceTrack": {
+                "ObjectName": "MovieSceneFloatTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0'",
+                "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.68"
+              },
+              "EvaluationTree": {
+                "Tree": {
+                  "Data": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": 0
+                      }
+                    ]
+                  },
+                  "RootNode": {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      }
+                    },
+                    "Parent": {
+                      "ChildrenHandle": {
+                        "EntryIndex": -1
+                      },
+                      "Index": -1
+                    },
+                    "ChildrenID": {
+                      "EntryIndex": 0
+                    },
+                    "DataID": {
+                      "EntryIndex": -1
+                    }
+                  },
+                  "ChildNodes": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "Range": {
+                          "LowerBound": {
+                            "Type": 1,
+                            "Value": {
+                              "Value": 0
+                            }
+                          },
+                          "UpperBound": {
+                            "Type": 0,
+                            "Value": {
+                              "Value": 21001
+                            }
+                          }
+                        },
+                        "Parent": {
+                          "ChildrenHandle": {
+                            "EntryIndex": -1
+                          },
+                          "Index": 0
+                        },
+                        "ChildrenID": {
+                          "EntryIndex": -1
+                        },
+                        "DataID": {
+                          "EntryIndex": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "ChildTemplates": [
+                {
+                  "TypeName": "/Script/MovieSceneTracks.MovieSceneFloatPropertySectionTemplate",
+                  "Data": {
+                    "FloatFunction": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "BlendType": "EMovieSceneBlendType::Absolute",
+                    "PropertyData": {
+                      "PropertyName": "RenderOpacity",
+                      "PropertyPath": "RenderOpacity",
+                      "FunctionName": "None",
+                      "NotifyFunctionName": "None"
+                    },
+                    "CompletionMode": "EMovieSceneCompletionMode::KeepState",
+                    "SourceSectionPtr": {
+                      "ObjectName": "MovieSceneFloatSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieSceneFloatTrack_0.MovieSceneFloatSection_0'",
+                      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.67"
+                    }
+                  }
+                }
+              ],
+              "TrackTemplate": {
+                "TypeName": "",
+                "Data": null
+              },
+              "EvaluationGroup": "None",
+              "bEvaluateInPreroll": false,
+              "bEvaluateInPostroll": false,
+              "bTearDownPriority": false
+            }
+          },
+          {
+            "Key": {
+              "Value": 1
+            },
+            "Value": {
+              "ObjectBindingID": "9B3D208F-47AE633F-C55DCAB7-BDF4DC23",
+              "EvaluationPriority": 1000,
+              "EvaluationMethod": "EEvaluationMethod::Static",
+              "Segments": {
+                "SegmentIdentifierToIndex": [
+                  0
+                ],
+                "SortedSegments": [
+                  {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 1,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 0,
+                        "Value": {
+                          "Value": 21001
+                        }
+                      }
+                    },
+                    "ID": {
+                      "IdentifierIndex": 0
+                    },
+                    "bAllowEmpty": false,
+                    "Impls": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": "ESectionEvaluationFlags::None"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "SourceTrack": {
+                "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1'",
+                "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.59"
+              },
+              "EvaluationTree": {
+                "Tree": {
+                  "Data": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": 0
+                      }
+                    ]
+                  },
+                  "RootNode": {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      }
+                    },
+                    "Parent": {
+                      "ChildrenHandle": {
+                        "EntryIndex": -1
+                      },
+                      "Index": -1
+                    },
+                    "ChildrenID": {
+                      "EntryIndex": 0
+                    },
+                    "DataID": {
+                      "EntryIndex": -1
+                    }
+                  },
+                  "ChildNodes": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "Range": {
+                          "LowerBound": {
+                            "Type": 1,
+                            "Value": {
+                              "Value": 0
+                            }
+                          },
+                          "UpperBound": {
+                            "Type": 0,
+                            "Value": {
+                              "Value": 21001
+                            }
+                          }
+                        },
+                        "Parent": {
+                          "ChildrenHandle": {
+                            "EntryIndex": -1
+                          },
+                          "Index": 0
+                        },
+                        "ChildrenID": {
+                          "EntryIndex": -1
+                        },
+                        "DataID": {
+                          "EntryIndex": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "ChildTemplates": [
+                {
+                  "TypeName": "/Script/UMG.MovieScene2DTransformSectionTemplate",
+                  "Data": {
+                    "Translation": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Translation[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 30.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Rotation": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Scale": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Scale[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Shear": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Shear[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 12001
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "BlendType": "EMovieSceneBlendType::Absolute",
+                    "Mask": {
+                      "Mask": 127
+                    },
+                    "PropertyData": {
+                      "PropertyName": "RenderTransform",
+                      "PropertyPath": "RenderTransform",
+                      "FunctionName": "None",
+                      "NotifyFunctionName": "None"
+                    },
+                    "CompletionMode": "EMovieSceneCompletionMode::KeepState",
+                    "SourceSectionPtr": {
+                      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_1.MovieScene2DTransformSection_0'",
+                      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.57"
+                    }
+                  }
+                }
+              ],
+              "TrackTemplate": {
+                "TypeName": "",
+                "Data": null
+              },
+              "EvaluationGroup": "None",
+              "bEvaluateInPreroll": false,
+              "bEvaluateInPostroll": false,
+              "bTearDownPriority": false
+            }
+          },
+          {
+            "Key": {
+              "Value": 2
+            },
+            "Value": {
+              "ObjectBindingID": "65F522A4-4EEFAF55-735C2CA4-076C68E3",
+              "EvaluationPriority": 1000,
+              "EvaluationMethod": "EEvaluationMethod::Static",
+              "Segments": {
+                "SegmentIdentifierToIndex": [
+                  0
+                ],
+                "SortedSegments": [
+                  {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 1,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 0,
+                        "Value": {
+                          "Value": 21001
+                        }
+                      }
+                    },
+                    "ID": {
+                      "IdentifierIndex": 0
+                    },
+                    "bAllowEmpty": false,
+                    "Impls": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": "ESectionEvaluationFlags::None"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "SourceTrack": {
+                "ObjectName": "MovieScene2DTransformTrack'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6'",
+                "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.60"
+              },
+              "EvaluationTree": {
+                "Tree": {
+                  "Data": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "ImplIndex": 0,
+                        "ForcedTime": {
+                          "Value": -2147483648
+                        },
+                        "Flags": 0
+                      }
+                    ]
+                  },
+                  "RootNode": {
+                    "Range": {
+                      "LowerBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      },
+                      "UpperBound": {
+                        "Type": 2,
+                        "Value": {
+                          "Value": 0
+                        }
+                      }
+                    },
+                    "Parent": {
+                      "ChildrenHandle": {
+                        "EntryIndex": -1
+                      },
+                      "Index": -1
+                    },
+                    "ChildrenID": {
+                      "EntryIndex": 0
+                    },
+                    "DataID": {
+                      "EntryIndex": -1
+                    }
+                  },
+                  "ChildNodes": {
+                    "Entries": [
+                      {
+                        "StartIndex": 0,
+                        "Size": 1,
+                        "Capacity": 1
+                      }
+                    ],
+                    "Items": [
+                      {
+                        "Range": {
+                          "LowerBound": {
+                            "Type": 1,
+                            "Value": {
+                              "Value": 0
+                            }
+                          },
+                          "UpperBound": {
+                            "Type": 0,
+                            "Value": {
+                              "Value": 21001
+                            }
+                          }
+                        },
+                        "Parent": {
+                          "ChildrenHandle": {
+                            "EntryIndex": -1
+                          },
+                          "Index": 0
+                        },
+                        "ChildrenID": {
+                          "EntryIndex": -1
+                        },
+                        "DataID": {
+                          "EntryIndex": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "ChildTemplates": [
+                {
+                  "TypeName": "/Script/UMG.MovieScene2DTransformSectionTemplate",
+                  "Data": {
+                    "Translation": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Translation[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Rotation": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Scale": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Scale[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 0
+                        },
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        },
+                        {
+                          "Value": 1.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Shear": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "Shear[1]": {
+                      "PreInfinityExtrap": "RCCE_Constant",
+                      "PostInfinityExtrap": "RCCE_Constant",
+                      "Times": [
+                        {
+                          "Value": 21000
+                        }
+                      ],
+                      "Values": [
+                        {
+                          "Value": 0.0,
+                          "Tangent": {
+                            "ArriveTangent": 0.0,
+                            "LeaveTangent": 0.0,
+                            "ArriveTangentWeight": 0.0,
+                            "LeaveTangentWeight": 0.0,
+                            "TangentWeightMode": 0
+                          },
+                          "InterpMode": 2,
+                          "TangentMode": 0
+                        }
+                      ],
+                      "DefaultValue": 0.0,
+                      "bHasDefaultValue": false,
+                      "TickResolution": {
+                        "Numerator": 60000,
+                        "Denominator": 1
+                      },
+                      "bShowCurve": false,
+                      "StructFallback": null
+                    },
+                    "BlendType": "EMovieSceneBlendType::Absolute",
+                    "Mask": {
+                      "Mask": 127
+                    },
+                    "PropertyData": {
+                      "PropertyName": "RenderTransform",
+                      "PropertyPath": "RenderTransform",
+                      "FunctionName": "None",
+                      "NotifyFunctionName": "None"
+                    },
+                    "CompletionMode": "EMovieSceneCompletionMode::KeepState",
+                    "SourceSectionPtr": {
+                      "ObjectName": "MovieScene2DTransformSection'BridgestoneSelectionPageBP_C:EnterAnimation_INST.EnterAnimation.MovieScene2DTransformTrack_6.MovieScene2DTransformSection_0'",
+                      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.58"
+                    }
+                  }
+                }
+              ],
+              "TrackTemplate": {
+                "TypeName": "",
+                "Data": null
+              },
+              "EvaluationGroup": "None",
+              "bEvaluateInPreroll": false,
+              "bEvaluateInPostroll": false,
+              "bTearDownPriority": false
+            }
+          }
+        ],
+        "EvaluationField": {
+          "Ranges": [
+            {
+              "Value": {
+                "LowerBound": {
+                  "Type": 2,
+                  "Value": {
+                    "Value": 0
+                  }
+                },
+                "UpperBound": {
+                  "Type": 0,
+                  "Value": {
+                    "Value": 0
+                  }
+                }
+              }
+            },
+            {
+              "Value": {
+                "LowerBound": {
+                  "Type": 1,
+                  "Value": {
+                    "Value": 0
+                  }
+                },
+                "UpperBound": {
+                  "Type": 0,
+                  "Value": {
+                    "Value": 21001
+                  }
+                }
+              }
+            },
+            {
+              "Value": {
+                "LowerBound": {
+                  "Type": 1,
+                  "Value": {
+                    "Value": 21001
+                  }
+                },
+                "UpperBound": {
+                  "Type": 2,
+                  "Value": {
+                    "Value": 0
+                  }
+                }
+              }
+            }
+          ],
+          "Groups": [
+            {
+              "LUTIndices": [],
+              "SegmentPtrLUT": []
+            },
+            {
+              "LUTIndices": [
+                {
+                  "LUTOffset": 0,
+                  "NumInitPtrs": 0,
+                  "NumEvalPtrs": 3
+                }
+              ],
+              "SegmentPtrLUT": [
+                {
+                  "SegmentID": {
+                    "IdentifierIndex": 0
+                  },
+                  "SequenceID": {
+                    "Value": 0
+                  },
+                  "TrackIdentifier": {
+                    "Value": 0
+                  }
+                },
+                {
+                  "SegmentID": {
+                    "IdentifierIndex": 0
+                  },
+                  "SequenceID": {
+                    "Value": 0
+                  },
+                  "TrackIdentifier": {
+                    "Value": 1
+                  }
+                },
+                {
+                  "SegmentID": {
+                    "IdentifierIndex": 0
+                  },
+                  "SequenceID": {
+                    "Value": 0
+                  },
+                  "TrackIdentifier": {
+                    "Value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "LUTIndices": [],
+              "SegmentPtrLUT": []
+            }
+          ],
+          "MetaData": [
+            {
+              "ActiveSequences": [
+                {
+                  "Value": 0
+                }
+              ],
+              "ActiveEntities": [],
+              "SubTemplateSerialNumbers": []
+            },
+            {
+              "ActiveSequences": [
+                {
+                  "Value": 0
+                }
+              ],
+              "ActiveEntities": [
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 0
+                    },
+                    "SectionIndex": 0
+                  },
+                  "SetupIndex": 1,
+                  "TearDownIndex": 65534
+                },
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 0
+                    },
+                    "SectionIndex": 4294967295
+                  },
+                  "SetupIndex": 0,
+                  "TearDownIndex": 65535
+                },
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 1
+                    },
+                    "SectionIndex": 0
+                  },
+                  "SetupIndex": 3,
+                  "TearDownIndex": 65532
+                },
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 1
+                    },
+                    "SectionIndex": 4294967295
+                  },
+                  "SetupIndex": 2,
+                  "TearDownIndex": 65533
+                },
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 2
+                    },
+                    "SectionIndex": 0
+                  },
+                  "SetupIndex": 5,
+                  "TearDownIndex": 65530
+                },
+                {
+                  "Key": {
+                    "SequenceID": {
+                      "Value": 0
+                    },
+                    "TrackIdentifier": {
+                      "Value": 2
+                    },
+                    "SectionIndex": 4294967295
+                  },
+                  "SetupIndex": 4,
+                  "TearDownIndex": 65531
+                }
+              ],
+              "SubTemplateSerialNumbers": []
+            },
+            {
+              "ActiveSequences": [
+                {
+                  "Value": 0
+                }
+              ],
+              "ActiveEntities": [],
+              "SubTemplateSerialNumbers": []
+            }
+          ]
+        },
+        "SequenceSignature": "F8844BEE-4D501039-0400D5BD-D21C2763",
+        "TemplateSerialNumber": {
+          "Value": 1
+        },
+        "TemplateLedger": {
+          "LastTrackIdentifier": {
+            "Value": 2
+          },
+          "TrackSignatureToTrackIdentifier": [
+            {
+              "Key": "F938BD98-41F09607-709300B3-0700F3C1",
+              "Value": {
+                "Value": 0
+              }
+            },
+            {
+              "Key": "73124D11-4E57514F-D987DE9C-016A3210",
+              "Value": {
+                "Value": 1
+              }
+            },
+            {
+              "Key": "8178FEDA-40E30B4F-94DB77A2-9A8A9529",
+              "Value": {
+                "Value": 2
+              }
+            }
+          ]
+        },
+        "TrackFieldData": {
+          "Field": {
+            "Data": {
+              "Entries": [
+                {
+                  "StartIndex": 0,
+                  "Size": 3,
+                  "Capacity": 3
+                }
+              ],
+              "Items": [
+                0,
+                1,
+                2
+              ]
+            },
+            "RootNode": {
+              "Range": {
+                "LowerBound": {
+                  "Type": 2,
+                  "Value": {
+                    "Value": 0
+                  }
+                },
+                "UpperBound": {
+                  "Type": 2,
+                  "Value": {
+                    "Value": 0
+                  }
+                }
+              },
+              "Parent": {
+                "ChildrenHandle": {
+                  "EntryIndex": -1
+                },
+                "Index": -1
+              },
+              "ChildrenID": {
+                "EntryIndex": 0
+              },
+              "DataID": {
+                "EntryIndex": -1
+              }
+            },
+            "ChildNodes": {
+              "Entries": [
+                {
+                  "StartIndex": 0,
+                  "Size": 1,
+                  "Capacity": 1
+                }
+              ],
+              "Items": [
+                {
+                  "Range": {
+                    "LowerBound": {
+                      "Type": 1,
+                      "Value": {
+                        "Value": 0
+                      }
+                    },
+                    "UpperBound": {
+                      "Type": 0,
+                      "Value": {
+                        "Value": 21001
+                      }
+                    }
+                  },
+                  "Parent": {
+                    "ChildrenHandle": {
+                      "EntryIndex": -1
+                    },
+                    "Index": 0
+                  },
+                  "ChildrenID": {
+                    "EntryIndex": -1
+                  },
+                  "DataID": {
+                    "EntryIndex": 0
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Signature": "F8844BEE-4D501039-0400D5BD-D21C2763"
+    }
+  },
+  {
+    "Type": "WidgetTree",
+    "Name": "WidgetTree",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WidgetTree'",
+    "Outer": {
+      "ObjectName": "WidgetBlueprintGeneratedClass'BridgestoneSelectionPageBP_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.12"
+    },
+    "Properties": {
+      "RootWidget": {
+        "ObjectName": "CanvasPanel'BridgestoneSelectionPageBP_C:WidgetTree.CanvasPanel_0'",
+        "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/BridgestoneSelectionPageBP.22"
+      }
+    }
+  }
+]

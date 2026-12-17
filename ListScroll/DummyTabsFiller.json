@@ -1,0 +1,86 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "DummyTabsFiller_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller",
+    "SuperStruct": {
+      "ObjectName": "Class'DebugPageFiller'",
+      "ObjectPath": "/Script/ride4"
+    },
+    "ClassFlags": "CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_EditInlineNew | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "DummyTabsFiller_C'Default__DummyTabsFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.1"
+    }
+  },
+  {
+    "Type": "DummyTabsFiller_C",
+    "Name": "Default__DummyTabsFiller_C",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.DummyTabsFiller_C'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller",
+    "Properties": {
+      "DebugData": [
+        {
+          "ObjectName": "DebugItemModel'Default__DummyTabsFiller_C:DebugItemModel_0'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.2"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyTabsFiller_C:DebugItemModel_1'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.3"
+        },
+        {
+          "ObjectName": "DebugItemModel'Default__DummyTabsFiller_C:DebugItemModel_2'",
+          "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.4"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_0",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyTabsFiller_C'Default__DummyTabsFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.1"
+    },
+    "Properties": {
+      "Key": "Tag1"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_1",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyTabsFiller_C'Default__DummyTabsFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.1"
+    },
+    "Properties": {
+      "Key": "Tag2"
+    }
+  },
+  {
+    "Type": "DebugItemModel",
+    "Name": "DebugItemModel_2",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DebugItemModel'",
+    "Outer": {
+      "ObjectName": "DummyTabsFiller_C'Default__DummyTabsFiller_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/DummyTabsFiller.1"
+    },
+    "Properties": {
+      "Key": "Tag3"
+    }
+  }
+]

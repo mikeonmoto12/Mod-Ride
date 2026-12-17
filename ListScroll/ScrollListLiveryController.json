@@ -1,0 +1,38 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "ScrollListLiveryController_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/ScrollListLiveryController",
+    "SuperStruct": {
+      "ObjectName": "Class'IgnitionScrollListLogic'",
+      "ObjectPath": "/Script/ignitionumg"
+    },
+    "ClassFlags": "CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "ScrollListLiveryController_C'Default__ScrollListLiveryController_C'",
+      "ObjectPath": "ride4/Content/assets/ui/Pages/ListScroll/ScrollListLiveryController.1"
+    }
+  },
+  {
+    "Type": "ScrollListLiveryController_C",
+    "Name": "Default__ScrollListLiveryController_C",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/ui/Pages/ListScroll/ScrollListLiveryController.ScrollListLiveryController_C'",
+    "Package": "ride4/Content/assets/ui/Pages/ListScroll/ScrollListLiveryController",
+    "Properties": {
+      "ButtonScrollClass": {
+        "ObjectName": "WidgetBlueprintGeneratedClass'ButtonScrollLiveryLevel_C'",
+        "ObjectPath": "ride4/Content/assets/ui/Widgets/Editor/ButtonScrollLiveryLevel.11"
+      },
+      "UseDefaultScroll": false
+    }
+  }
+]
