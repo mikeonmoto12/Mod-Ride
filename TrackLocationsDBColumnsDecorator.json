@@ -1,0 +1,81 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "TrackLocationsDBColumnsDecorator",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "ride4/Content/assets/data/db/DecoratorLibrary/TrackLocationsDBColumnsDecorator",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'DBDecoratorStruct'",
+        "ObjectPath": "/Script/ride4"
+      }
+    },
+    "Rows": {
+      "Name": {
+        "Prefix": "",
+        "Postfix": "_Name"
+      },
+      "Name_Short": {
+        "Prefix": "TRACK_",
+        "Postfix": "_NAME_SHORT"
+      },
+      "TrackLocationLogo": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track_Logo/",
+        "Postfix": "_Logo"
+      },
+      "TrackLocationBig": {
+        "Prefix": "/Game/assets/ui/bitmaps/DynamicResources/Track/LocationBig/",
+        "Postfix": "_Big"
+      },
+      "TrackLocationTile": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track_Tile/",
+        "Postfix": "_Tile"
+      },
+      "TrackLocationMedium": {
+        "Prefix": "/Game/assets/ui/bitmaps/DynamicResources/Track/LocationMedium/",
+        "Postfix": "_Medium"
+      },
+      "Description": {
+        "Prefix": "",
+        "Postfix": "_Description"
+      },
+      "TrackLocationLogoBig": {
+        "Prefix": "/Game/assets/ui/bitmaps/DynamicResources/Track/LocationLogoBig/",
+        "Postfix": "_Logo_Big"
+      },
+      "LocationLogoLeft": {
+        "Prefix": "/Game/assets/ui/bitmaps/DynamicResources/Track/LocationLogoLeft/",
+        "Postfix": "_Logo_Left"
+      },
+      "Tag": {
+        "Prefix": "TRACK_CATEGORY_",
+        "Postfix": ""
+      },
+      "LocationDay1": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track/Track_Bkg/",
+        "Postfix": "_Day1"
+      },
+      "LocationDay2": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track/Track_Bkg/",
+        "Postfix": "_Day2"
+      },
+      "LocationDay3": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track/Track_Bkg/",
+        "Postfix": "_Day3"
+      },
+      "LogoBig": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track/Track_LogoBig/",
+        "Postfix": "_LogoBig"
+      },
+      "WorldMap": {
+        "Prefix": "/Game/assets/ui/Images/Libraries/Track/Track_WorldMap/",
+        "Postfix": "_WorldMap"
+      },
+      "AreaName": {
+        "Prefix": "",
+        "Postfix": "-AREA_NAME"
+      }
+    }
+  }
+]
