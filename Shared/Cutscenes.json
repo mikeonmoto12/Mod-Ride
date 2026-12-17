@@ -1,0 +1,265 @@
+[
+  {
+    "Type": "Actor",
+    "Name": "LS_StartingGrid_Offset",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Actor'",
+    "Outer": {
+      "ObjectName": "Level'Cutscenes:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.2"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cutscenes:PersistentLevel.LS_StartingGrid_Offset.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.5"
+      },
+      "Tags": [
+        "LS_StartingGrid_00Offset",
+        "OffsetStartingGridActor",
+        "LS_StartingGrid_01Offset",
+        "LS_StartingGrid_02Offset",
+        "LS_StartingGrid_03Offset",
+        "LS_StartingGrid_04Offset",
+        "LS_StartingGrid_05Offset",
+        "LS_StartingGrid_06Offset"
+      ],
+      "InstanceComponents": [
+        {
+          "ObjectName": "SceneComponent'Cutscenes:PersistentLevel.LS_StartingGrid_Offset.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.5"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Actor",
+    "Name": "LS_trafficLight_Offset",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Actor'",
+    "Outer": {
+      "ObjectName": "Level'Cutscenes:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.2"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Cutscenes:PersistentLevel.LS_trafficLight_Offset.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.6"
+      },
+      "Tags": [
+        "TrafficLightOffset",
+        "LS_TrafficLight_ROffset",
+        "LS_TrafficLight_LOffset",
+        "LS_TrafficLight_Moto23_LOffset",
+        "LS_TrafficLight_Moto23_ROffset",
+        "LS_TrafficLight_EBike_ROffset",
+        "LS_TrafficLight_EBike_LOffset"
+      ],
+      "InstanceComponents": [
+        {
+          "ObjectName": "SceneComponent'Cutscenes:PersistentLevel.LS_trafficLight_Offset.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.6"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'Cutscenes'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.7"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'Cutscenes:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.3"
+      },
+      "LevelBuildDataId": "B16DB0BB-42889650-2977FD82-854F553E",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'Cutscenes:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.8"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'Cutscenes:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.8"
+      },
+      null,
+      {
+        "ObjectName": "Actor'Cutscenes:PersistentLevel.LS_StartingGrid_Offset'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.0"
+      },
+      {
+        "ObjectName": "Actor'Cutscenes:PersistentLevel.LS_trafficLight_Offset'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.1"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'Cutscenes:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.3"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'Cutscenes:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.2"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "2039AC41-4E5DF835-8A810EAE-0A677A49",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'Cutscenes:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.8"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "Actor'Cutscenes:PersistentLevel.LS_StartingGrid_Offset'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.0"
+    },
+    "Properties": {
+      "CreationMethod": "EComponentCreationMethod::Instance"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "Actor'Cutscenes:PersistentLevel.LS_trafficLight_Offset'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.1"
+    },
+    "Properties": {
+      "CreationMethod": "EComponentCreationMethod::Instance"
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "Cutscenes",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/Shared/Cutscenes",
+    "PersistentLevel": {
+      "ObjectName": "Level'Cutscenes:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.2"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'Cutscenes:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.2"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'Cutscenes:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/Shared/Cutscenes.4"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]

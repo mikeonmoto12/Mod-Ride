@@ -1,0 +1,3914 @@
+[
+  {
+    "Type": "BikeEffectsCommandManagerBP_C",
+    "Name": "BikeEffectsCommandManagerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/GFX/BikeEffectsCommandManagerBP.BikeEffectsCommandManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "BikeEffectsCommandManagerBP_C'Default__BikeEffectsCommandManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/BikeEffectsCommandManagerBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.BikeEffectsCommandManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.102"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.BikeEffectsCommandManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.102"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.BikeEffectsCommandManagerBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.102"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart10'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.56"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1779.9999,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart11'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.57"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1839.9999,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart12'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.58"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1439.9999,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart13'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.59"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1039.9999,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart14'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.60"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 639.99994,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart15'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.61"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 239.99998,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart16'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.62"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -159.99998,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart17'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.63"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -560.0,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart18'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.64"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -959.99994,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart19'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.65"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1360.0,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.66"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1420.0,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart20'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.67"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1759.9999,
+        "Y": 680.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart21'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.68"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1839.9999,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart22'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.69"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1439.9999,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart23'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.70"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1039.9999,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart24'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.71"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 639.99994,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart25'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.72"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 239.99998,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart26'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.73"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -159.99998,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart27'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.74"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -560.0,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart28'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.75"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -959.99994,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart29'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.76"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1360.0,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart30'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.77"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1759.9999,
+        "Y": -719.99994,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart31'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.78"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1859.9999,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart32'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.79"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1459.9999,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart33'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.80"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1060.0,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart34'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.81"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 659.99994,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart35'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.82"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 259.99997,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart36'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.83"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -140.0,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart37'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.84"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -539.99994,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart38'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.85"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -939.99994,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart39'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.86"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1339.9999,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart3_5'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.87"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1019.9999,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart4'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.88"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 620.0,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart40'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.89"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1739.9999,
+        "Y": -2120.0,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart5'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.90"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 219.99998,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart6'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.91"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -179.99998,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart7'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.92"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -579.99994,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart8'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.93"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -979.99994,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart9'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.94"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": -1379.9999,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCapsule",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Outer": {
+      "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart_1'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.95"
+    },
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'NavArea_Obstacle'",
+        "ObjectPath": "/Script/NavigationSystem"
+      },
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "RelativeLocation": {
+        "X": 1819.9999,
+        "Y": 2079.9998,
+        "Z": -19907.8
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 89.99999,
+        "Roll": 0.0
+      },
+      "bAbsoluteScale": true
+    }
+  },
+  {
+    "Type": "EnvironmentRendererActorBP_C",
+    "Name": "EnvironmentRendererActorBP_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/EnvironmentRendererActorBP.EnvironmentRendererActorBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "EnvironmentRendererActorBP_C'Default__EnvironmentRendererActorBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/EnvironmentRendererActorBP.3"
+    },
+    "Properties": {
+      "SkyBoxComponent": {
+        "ObjectName": "StaticMeshComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.SkyBox'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.116"
+      },
+      "CaptureComponentCube": {
+        "ObjectName": "SceneCaptureComponentCube'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.SceneCaptureCube'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.101"
+      },
+      "CaptureComponent2D": {
+        "ObjectName": "SceneCaptureComponent2D'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.SceneCapture2D'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.100"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.103"
+      }
+    }
+  },
+  {
+    "Type": "GameCutsceneManager_C",
+    "Name": "GameCutsceneManager_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Cutscenes/GameCutsceneManager.GameCutsceneManager_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "GameCutsceneManager_C'Default__GameCutsceneManager_C'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/GameCutsceneManager.1"
+    },
+    "Properties": {
+      "IgnitionCutsceneOverride": {
+        "ObjectName": "IgnitionCutsceneOverrideComponent'Limbo:PersistentLevel.GameCutsceneManager_2.IgnitionCutsceneOverride'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.49"
+      },
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameCutsceneManager_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.104"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameCutsceneManager_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.104"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameCutsceneManager_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.104"
+        },
+        {
+          "ObjectName": "IgnitionCutsceneOverrideComponent'Limbo:PersistentLevel.GameCutsceneManager_2.IgnitionCutsceneOverride'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.49"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "GameIdealTrajectory_BP_C",
+    "Name": "GameIdealTrajectory_BP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/Gameplay/GameIdealTrajectory_BP.GameIdealTrajectory_BP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "GameIdealTrajectory_BP_C'Default__GameIdealTrajectory_BP_C'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/GameIdealTrajectory_BP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameIdealTrajectory_BP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.105"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameIdealTrajectory_BP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.105"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameIdealTrajectory_BP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.105"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "GameSkidManagerActorBP_C",
+    "Name": "GameSkidManagerActorBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/rendering/GameSkidManagerActorBP.GameSkidManagerActorBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "GameSkidManagerActorBP_C'Default__GameSkidManagerActorBP_C'",
+      "ObjectPath": "ride4/Content/assets/data/rendering/GameSkidManagerActorBP.1"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameSkidManagerActorBP_2.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.106"
+      }
+    }
+  },
+  {
+    "Type": "GameTickDistributor_C",
+    "Name": "GameTickDistributor_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/data/performance/GameTickDistributor.GameTickDistributor_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "GameTickDistributor_C'Default__GameTickDistributor_C'",
+      "ObjectPath": "ride4/Content/assets/data/performance/GameTickDistributor.1"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.GameTickDistributor_2.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.107"
+      }
+    }
+  },
+  {
+    "Type": "HeadlightsManagerBP_C",
+    "Name": "HeadlightsManagerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/ProjectionEditor/HeadlightsManagerBP.HeadlightsManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "HeadlightsManagerBP_C'Default__HeadlightsManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/ProjectionEditor/HeadlightsManagerBP.1"
+    },
+    "Properties": {
+      "DebugSpotlightComponet": {
+        "ObjectName": "SpotLightComponent'Limbo:PersistentLevel.HeadlightsManagerBP_2.DebugSpotlightComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.113"
+      },
+      "RootComponent": null
+    }
+  },
+  {
+    "Type": "IgnitionAltimetryManager",
+    "Name": "IgnitionAltimetryManager_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionAltimetryManager'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    }
+  },
+  {
+    "Type": "IgnitionCustomizationManager",
+    "Name": "IgnitionCustomizationManager_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCustomizationManager'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.IgnitionCustomizationManager_1.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.108"
+      }
+    }
+  },
+  {
+    "Type": "IgnitionCutsceneOverrideComponent",
+    "Name": "IgnitionCutsceneOverride",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'IgnitionCutsceneOverrideComponent'",
+    "Outer": {
+      "ObjectName": "GameCutsceneManager_C'Limbo:PersistentLevel.GameCutsceneManager_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.42"
+    },
+    "Template": {
+      "ObjectName": "IgnitionCutsceneOverrideComponent'GameCutsceneManager_C:IgnitionCutsceneOverride_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/GameCutsceneManager.2"
+    },
+    "Properties": {
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Level'",
+    "Outer": {
+      "ObjectName": "World'Limbo'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.118"
+    },
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'Limbo:PersistentLevel.Model_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.53"
+      },
+      "LevelBuildDataId": "11FC11F4-48EFEBC3-A1E81BBF-17F3F2E0",
+      "WorldSettings": {
+        "ObjectName": "WorldSettings'Limbo:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.119"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "WorldSettings'Limbo:PersistentLevel.WorldSettings'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.119"
+      },
+      null,
+      {
+        "ObjectName": "IgnitionAltimetryManager'Limbo:PersistentLevel.IgnitionAltimetryManager_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.47"
+      },
+      {
+        "ObjectName": "ParticlesManagerActorBP_C'Limbo:PersistentLevel.ParticlesManagerActorBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.55"
+      },
+      {
+        "ObjectName": "GameSkidManagerActorBP_C'Limbo:PersistentLevel.GameSkidManagerActorBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.44"
+      },
+      {
+        "ObjectName": "GameCutsceneManager_C'Limbo:PersistentLevel.GameCutsceneManager_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.42"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.95"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.66"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart3_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.87"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart4'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.88"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart5'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.90"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart6'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.91"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart7'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.92"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart8'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.93"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart9'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.94"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart10'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.56"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart11'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.57"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart12'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.58"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart13'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.59"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart14'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.60"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart15'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.61"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart16'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.62"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart17'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.63"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart18'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.64"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart19'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.65"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart20'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.67"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart21'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.68"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart22'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.69"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart23'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.70"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart24'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.71"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart25'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.72"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart26'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.73"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart27'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.74"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart28'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.75"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart29'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.76"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart30'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.77"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart31'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.78"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart32'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.79"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart33'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.80"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart34'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.81"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart35'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.82"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart36'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.83"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart37'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.84"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart38'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.85"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart39'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.86"
+      },
+      {
+        "ObjectName": "PlayerStart'Limbo:PersistentLevel.PlayerStart40'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.89"
+      },
+      {
+        "ObjectName": "StaticMeshActor'Limbo:PersistentLevel.Cube_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.114"
+      },
+      {
+        "ObjectName": "ProjectionEditorBP_C'Limbo:PersistentLevel.ProjectionEditorBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.96"
+      },
+      {
+        "ObjectName": "ProjectionRenderingActorBP_C'Limbo:PersistentLevel.ProjectionRenderingActorBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.97"
+      },
+      {
+        "ObjectName": "ProjectionRulesManagerBP_C'Limbo:PersistentLevel.ProjectionRulesManagerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.98"
+      },
+      {
+        "ObjectName": "TrackEffectsManagerBP_C'Limbo:PersistentLevel.TrackEffectsManagerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.117"
+      },
+      {
+        "ObjectName": "HeadlightsManagerBP_C'Limbo:PersistentLevel.HeadlightsManagerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.46"
+      },
+      {
+        "ObjectName": "ShadowTriggerManagerBP_C'Limbo:PersistentLevel.ShadowTriggerManagerBP_5'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.112"
+      },
+      {
+        "ObjectName": "BikeEffectsCommandManagerBP_C'Limbo:PersistentLevel.BikeEffectsCommandManagerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.0"
+      },
+      {
+        "ObjectName": "RaceCommandManagerBP_C'Limbo:PersistentLevel.RaceCommandManagerBP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.99"
+      },
+      {
+        "ObjectName": "GameTickDistributor_C'Limbo:PersistentLevel.GameTickDistributor_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.45"
+      },
+      {
+        "ObjectName": "IgnitionCustomizationManager'Limbo:PersistentLevel.IgnitionCustomizationManager_1'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.48"
+      },
+      {
+        "ObjectName": "EnvironmentRendererActorBP_C'Limbo:PersistentLevel.EnvironmentRendererActorBP_3'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.41"
+      },
+      {
+        "ObjectName": "GameIdealTrajectory_BP_C'Limbo:PersistentLevel.GameIdealTrajectory_BP_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.43"
+      },
+      {
+        "ObjectName": "LodManagerActor'Limbo:PersistentLevel.LodManagerActor_2'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.51"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/maps/startup/startup",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'Limbo:PersistentLevel.Model_0'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.53"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "LodManagerActor",
+    "Name": "LodManagerActor_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'LodManagerActor'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    }
+  },
+  {
+    "Type": "MaterialInstanceDynamic",
+    "Name": "MaterialInstanceDynamic_1",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceDynamic'",
+    "Outer": {
+      "ObjectName": "StaticMeshComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.SkyBox'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.116"
+    },
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SkyBox_Material'",
+        "ObjectPath": "Engine/Plugins/ignitionrendering/Content/assets/graphics/environment/SkyBox_Material.0"
+      },
+      "BasePropertyOverrides": {
+        "TwoSided": true,
+        "ShadingModel": "MSM_Unlit",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "CachedReferencedTextures": [
+        {
+          "ObjectName": "TextureCube'SkyBox_Texture'",
+          "ObjectPath": "Engine/Plugins/ignitionrendering/Content/assets/graphics/environment/SkyBox_Texture.0"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Model'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "751F9B76-4DFCEEE2-F2BE0784-BDCD6405",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Outer": {
+      "ObjectName": "WorldSettings'Limbo:PersistentLevel.WorldSettings'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.119"
+    },
+    "Properties": {
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/NavigationSystem.NavigationSystemV1",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "ParticlesManagerActorBP_C",
+    "Name": "ParticlesManagerActorBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/GFX/ParticlesManagerActorBP.ParticlesManagerActorBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "ParticlesManagerActorBP_C'Default__ParticlesManagerActorBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/ParticlesManagerActorBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.ParticlesManagerActorBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.109"
+      },
+      "DefaultBackFireTemplate": {
+        "ObjectName": "ParticleSystem'P_BikeExhaust1'",
+        "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeExhaust1.131"
+      },
+      "Behaviours": [
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Sand_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Sand_Terrain.0"
+          },
+          "SlipParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSand_TrailNEW'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSand_TrailNEW.77"
+          },
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSand_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSand_Trail.109"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSand_Collision'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSand_Collision.123"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSand_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSand_Burnout.149"
+          },
+          "BurnoutThreshold": 1.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Grass_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Grass_Terrain.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeGrass_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeGrass_Trail.202"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeGrass_Collision'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeGrass_Collision.143"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeGrass_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeGrass_Burnout.243"
+          },
+          "BurnoutThreshold": 1.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Gravel_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Gravel_Terrain.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSand_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSand_Trail.109"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeGravel_Collision'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeGravel_Collision.59"
+          },
+          "CollisionThreshold": 100.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 1.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Tarmac_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Tarmac_Terrain.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 10.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Tarmac_Terrain_Dirty'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Tarmac_Terrain_Dirty.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 10.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Kerb_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Kerb_Terrain.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 10.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Concrete_Terrain'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Concrete_Terrain.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 10.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Concrete_Terrain_Grid'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Concrete_Terrain_Grid.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmac_Burnout'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/Burnout/Burnout_Tarmac/P_BikeTarmac_Burnout.126"
+          },
+          "BurnoutThreshold": 10.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Metal_Terrain_Grid'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Metal_Terrain_Grid.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeTarmacWater_Trail'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeTarmacWater_Trail.136"
+          },
+          "TrailThreshold": 200.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": null,
+          "BurnoutThreshold": 0.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Metal_Props_Soft'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Metal_Props_Soft.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": null,
+          "TrailThreshold": 0.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": null,
+          "BurnoutThreshold": 0.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Metal_Props_Hard'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Metal_props_hard.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": null,
+          "TrailThreshold": 0.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": null,
+          "BurnoutThreshold": 0.0
+        },
+        {
+          "Material": {
+            "ObjectName": "PhysicalMaterial'Concrete_Props'",
+            "ObjectPath": "Engine/Plugins/ignitiongameplay/Content/assets/data/Physics/physical_materials/Concrete_Props.0"
+          },
+          "SlipParticleSystem": null,
+          "SlipThreshold": 0.0,
+          "TrailParticleSystem": null,
+          "TrailThreshold": 0.0,
+          "CollisionParticleSystem": {
+            "ObjectName": "ParticleSystem'P_BikeSparkles'",
+            "ObjectPath": "ride4/Content/assets/graphics/effects/Bike_FX/particle_systems/P_BikeSparkles.59"
+          },
+          "CollisionThreshold": 10.0,
+          "BurnoutParticleSystem": null,
+          "BurnoutThreshold": 0.0
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.ParticlesManagerActorBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.109"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.ParticlesManagerActorBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.109"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart10",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart10.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.1"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart10.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.1"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart11",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart11.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.2"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart11.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.2"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart12",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart12.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.3"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart12.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.3"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart13",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart13.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.4"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart13.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.4"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart14",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart14.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.5"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart14.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.5"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart15",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart15.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.6"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart15.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.6"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart16",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart16.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.7"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart16.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.7"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart17",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart17.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.8"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart17.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.8"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart18",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart18.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.9"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart18.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.9"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart19",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart19.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.10"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart19.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.10"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart2.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.11"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart2.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.11"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart20",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart20.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.12"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart20.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.12"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart21",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart21.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.13"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart21.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.13"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart22",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart22.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.14"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart22.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.14"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart23",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart23.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.15"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart23.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.15"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart24",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart24.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.16"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart24.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.16"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart25",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart25.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.17"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart25.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.17"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart26",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart26.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.18"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart26.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.18"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart27",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart27.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.19"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart27.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.19"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart28",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart28.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.20"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart28.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.20"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart29",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart29.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.21"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart29.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.21"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart30",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart30.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.22"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart30.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.22"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart31",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart31.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.23"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart31.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.23"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart32",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart32.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.24"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart32.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.24"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart33",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart33.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.25"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart33.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.25"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart34",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart34.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.26"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart34.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.26"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart35",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart35.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.27"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart35.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.27"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart36",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart36.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.28"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart36.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.28"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart37",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart37.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.29"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart37.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.29"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart38",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart38.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.30"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart38.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.30"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart39",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart39.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.31"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart39.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.31"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart3_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart3_5.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.32"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart3_5.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.32"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart4.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.33"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart4.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.33"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart40",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart40.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.34"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart40.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.34"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart5.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.35"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart5.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.35"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart6.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.36"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart6.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.36"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart7",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart7.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.37"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart7.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.37"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart8.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.38"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart8.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.38"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart9.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.39"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "SpawnCollisionHandlingMethod": "ESpawnActorCollisionHandlingMethod::AlwaysSpawn",
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart9.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.39"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "PlayerStart",
+    "Name": "PlayerStart_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PlayerStart'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "PlayerStartTag": "LimboPlayerStart",
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart_1.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.40"
+      },
+      "GoodSprite": null,
+      "BadSprite": null,
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Limbo:PersistentLevel.PlayerStart_1.CollisionCapsule'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.40"
+      },
+      "Tags": [
+        "LimboPlayerStart"
+      ]
+    }
+  },
+  {
+    "Type": "ProjectionEditorBP_C",
+    "Name": "ProjectionEditorBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/ProjectionEditor/ProjectionEditorBP.ProjectionEditorBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "ProjectionEditorBP_C'Default__ProjectionEditorBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/ProjectionEditor/ProjectionEditorBP.1"
+    },
+    "Properties": {
+      "RootComponent": null
+    }
+  },
+  {
+    "Type": "ProjectionRenderingActorBP_C",
+    "Name": "ProjectionRenderingActorBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/ProjectionEditor/ProjectionRenderingActorBP.ProjectionRenderingActorBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "ProjectionRenderingActorBP_C'Default__ProjectionRenderingActorBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/ProjectionEditor/ProjectionRenderingActorBP.1"
+    },
+    "Properties": {
+      "RootComponent": null
+    }
+  },
+  {
+    "Type": "ProjectionRulesManagerBP_C",
+    "Name": "ProjectionRulesManagerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/ProjectionEditor/ProjectionRulesManagerBP.ProjectionRulesManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "ProjectionRulesManagerBP_C'Default__ProjectionRulesManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/ProjectionEditor/ProjectionRulesManagerBP.1"
+    },
+    "Properties": {
+      "RootComponent": null
+    }
+  },
+  {
+    "Type": "RaceCommandManagerBP_C",
+    "Name": "RaceCommandManagerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/GFX/RaceCommandManagerBP.RaceCommandManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "RaceCommandManagerBP_C'Default__RaceCommandManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/RaceCommandManagerBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.RaceCommandManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.110"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.RaceCommandManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.110"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.RaceCommandManagerBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.110"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneCaptureComponent2D",
+    "Name": "SceneCapture2D",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneCaptureComponent2D'",
+    "Outer": {
+      "ObjectName": "EnvironmentRendererActorBP_C'Limbo:PersistentLevel.EnvironmentRendererActorBP_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.41"
+    },
+    "Template": {
+      "ObjectName": "SceneCaptureComponent2D'Default__EnvironmentRendererActorBP_C:SceneCapture2D'",
+      "ObjectPath": "ride4/Content/assets/blueprint/EnvironmentRendererActorBP.4"
+    },
+    "Properties": {
+      "bCaptureEveryFrame": false,
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.103"
+      }
+    }
+  },
+  {
+    "Type": "SceneCaptureComponentCube",
+    "Name": "SceneCaptureCube",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneCaptureComponentCube'",
+    "Outer": {
+      "ObjectName": "EnvironmentRendererActorBP_C'Limbo:PersistentLevel.EnvironmentRendererActorBP_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.41"
+    },
+    "Template": {
+      "ObjectName": "SceneCaptureComponentCube'Default__EnvironmentRendererActorBP_C:SceneCaptureCube'",
+      "ObjectPath": "ride4/Content/assets/blueprint/EnvironmentRendererActorBP.5"
+    },
+    "Properties": {
+      "bCaptureEveryFrame": false,
+      "ShowFlagSettings": [
+        {
+          "ShowFlagName": "AntiAliasing",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Decals",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Fog",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Landscape",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Particles",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "InstancedGrass",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Paper2DSprites",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "TextRender",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "TemporalAA",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "DynamicShadows",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "AmbientOcclusion",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "DistanceFieldAO",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "LightFunctions",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "LightShafts",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "ReflectionEnvironment",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "ScreenSpaceReflections",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "TexturedLightProfiles",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "VolumetricFog",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "AmbientCubemap",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Translucency",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "BSP",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "AtmosphericFog",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "Bloom",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "EyeAdaptation",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "CSMShadows",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "SkeletalMeshes",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "FullGBuffersClear",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "InstancedFoliage",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "OcclusionTests",
+          "Enabled": false
+        },
+        {
+          "ShowFlagName": "ZPrePass",
+          "Enabled": false
+        }
+      ],
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.103"
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "BikeEffectsCommandManagerBP_C'Limbo:PersistentLevel.BikeEffectsCommandManagerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.0"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'BikeEffectsCommandManagerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/BikeEffectsCommandManagerBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -48.84617,
+        "Y": 297.85587,
+        "Z": -34.255753
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "EnvironmentRendererActorBP_C'Limbo:PersistentLevel.EnvironmentRendererActorBP_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.41"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'Default__EnvironmentRendererActorBP_C:RootComponent'",
+      "ObjectPath": "ride4/Content/assets/blueprint/EnvironmentRendererActorBP.6"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -770.0,
+        "Y": -160.0,
+        "Z": -19950.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "GameCutsceneManager_C'Limbo:PersistentLevel.GameCutsceneManager_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.42"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'GameCutsceneManager_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Cutscenes/GameCutsceneManager.3"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -1210.0,
+        "Y": 10.0,
+        "Z": -17410.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "GameIdealTrajectory_BP_C'Limbo:PersistentLevel.GameIdealTrajectory_BP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.43"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'GameIdealTrajectory_BP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/data/Gameplay/GameIdealTrajectory_BP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -170.0,
+        "Y": -260.0,
+        "Z": -19950.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "GameSkidManagerActorBP_C'Limbo:PersistentLevel.GameSkidManagerActorBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.44"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'Default__GameSkidManagerActorBP_C:RootComponent'",
+      "ObjectPath": "ride4/Content/assets/data/rendering/GameSkidManagerActorBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -520.0,
+        "Y": 700.0,
+        "Z": -20000.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "GameTickDistributor_C'Limbo:PersistentLevel.GameTickDistributor_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.45"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'Default__GameTickDistributor_C:RootComponent'",
+      "ObjectPath": "ride4/Content/assets/data/performance/GameTickDistributor.2"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "RootComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "IgnitionCustomizationManager'Limbo:PersistentLevel.IgnitionCustomizationManager_1'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.48"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "ParticlesManagerActorBP_C'Limbo:PersistentLevel.ParticlesManagerActorBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.55"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'ParticlesManagerActorBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/ParticlesManagerActorBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -740.0,
+        "Y": -440.0,
+        "Z": -17330.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "RaceCommandManagerBP_C'Limbo:PersistentLevel.RaceCommandManagerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.99"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'RaceCommandManagerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/RaceCommandManagerBP.2"
+    },
+    "Properties": {
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Flags": "RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SceneComponent'",
+    "Outer": {
+      "ObjectName": "TrackEffectsManagerBP_C'Limbo:PersistentLevel.TrackEffectsManagerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.117"
+    },
+    "Template": {
+      "ObjectName": "SceneComponent'TrackEffectsManagerBP_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "ride4/Content/assets/blueprint/TrackEffectsManagerBP.2"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -549.3352,
+        "Y": -38.802002,
+        "Z": -19950.0
+      },
+      "UCSSerializationIndex": 0,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ShadowTriggerManagerBP_C",
+    "Name": "ShadowTriggerManagerBP_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/GFX/ShadowTriggerManagerBP.ShadowTriggerManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "ShadowTriggerManagerBP_C'Default__ShadowTriggerManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/GFX/ShadowTriggerManagerBP.1"
+    },
+    "Properties": {
+      "RootComponent": null
+    }
+  },
+  {
+    "Type": "SpotLightComponent",
+    "Name": "DebugSpotlightComponent",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SpotLightComponent'",
+    "Outer": {
+      "ObjectName": "HeadlightsManagerBP_C'Limbo:PersistentLevel.HeadlightsManagerBP_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.46"
+    },
+    "Template": {
+      "ObjectName": "SpotLightComponent'Default__HeadlightsManagerBP_C:DebugSpotlightComponent'",
+      "ObjectPath": "ride4/Content/assets/blueprint/ProjectionEditor/HeadlightsManagerBP.5"
+    },
+    "Properties": {
+      "AttachParent": null
+    },
+    "IntensityNits": 20.0
+  },
+  {
+    "Type": "StaticMeshActor",
+    "Name": "Cube_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshActor'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "StaticMeshComponent": {
+        "ObjectName": "StaticMeshComponent'Limbo:PersistentLevel.Cube_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.115"
+      },
+      "RootComponent": {
+        "ObjectName": "StaticMeshComponent'Limbo:PersistentLevel.Cube_2.StaticMeshComponent0'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.115"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshComponent0",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "StaticMeshActor'Limbo:PersistentLevel.Cube_2'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.114"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'Cube'",
+        "ObjectPath": "Engine/Content/BasicShapes/Cube.1"
+      },
+      "bUseDefaultCollision": false,
+      "OverrideMaterials": [
+        {
+          "ObjectName": "Material'BasicShapeMaterial'",
+          "ObjectPath": "Engine/Content/BasicShapes/BasicShapeMaterial.0"
+        }
+      ],
+      "CastShadow": false,
+      "BodyInstance": {
+        "ObjectType": "ECC_GameTraceChannel4",
+        "CollisionProfileName": "TerrainCollision",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "Suspension",
+              "Response": "ECR_Block"
+            },
+            {
+              "Channel": "TerrainTrace",
+              "Response": "ECR_Block"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -20000.0
+      },
+      "RelativeScale3D": {
+        "X": 60.0,
+        "Y": 60.0,
+        "Z": 1.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "SkyBox",
+    "Flags": "RF_Transactional | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Outer": {
+      "ObjectName": "EnvironmentRendererActorBP_C'Limbo:PersistentLevel.EnvironmentRendererActorBP_3'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.41"
+    },
+    "Template": {
+      "ObjectName": "StaticMeshComponent'Default__EnvironmentRendererActorBP_C:SkyBox'",
+      "ObjectPath": "ride4/Content/assets/blueprint/EnvironmentRendererActorBP.10"
+    },
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'SkyBox_Mesh'",
+        "ObjectPath": "Engine/Plugins/ignitionrendering/Content/assets/graphics/environment/SkyBox_Mesh.1"
+      },
+      "OverrideMaterials": [
+        {
+          "ObjectName": "MaterialInstanceDynamic'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.SkyBox.MaterialInstanceDynamic_1'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.52"
+        }
+      ],
+      "BodyInstance": {
+        "bInterpolateWhenSubStepping": false
+      },
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.EnvironmentRendererActorBP_3.RootComponent'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.103"
+      }
+    }
+  },
+  {
+    "Type": "TrackEffectsManagerBP_C",
+    "Name": "TrackEffectsManagerBP_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'ride4/Content/assets/blueprint/TrackEffectsManagerBP.TrackEffectsManagerBP_C'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Template": {
+      "ObjectName": "TrackEffectsManagerBP_C'Default__TrackEffectsManagerBP_C'",
+      "ObjectPath": "ride4/Content/assets/blueprint/TrackEffectsManagerBP.1"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.TrackEffectsManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.111"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Limbo:PersistentLevel.TrackEffectsManagerBP_2.DefaultSceneRoot'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.111"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Limbo:PersistentLevel.TrackEffectsManagerBP_2.DefaultSceneRoot'",
+          "ObjectPath": "ride4/Content/maps/tracks/common/limbo.111"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "Limbo",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'World'",
+    "Package": "ride4/Content/maps/tracks/common/limbo",
+    "PersistentLevel": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  },
+  {
+    "Type": "WorldSettings",
+    "Name": "WorldSettings",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'WorldSettings'",
+    "Outer": {
+      "ObjectName": "Level'Limbo:PersistentLevel'",
+      "ObjectPath": "ride4/Content/maps/tracks/common/limbo.50"
+    },
+    "Properties": {
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'Limbo:PersistentLevel.WorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "ride4/Content/maps/tracks/common/limbo.54"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+]
